@@ -1,0 +1,2211 @@
+fund_house           aum_crore  num_schemes
+-------------------  ---------  -----------
+SBI Mutual Fund      1250000.0  186        
+ICICI Prudential MF  1074000.0  216        
+HDFC Mutual Fund     930000.0   195        
+Nippon India MF      700000.0   177        
+Kotak Mahindra MF    580000.0   168        
+scheme_name                                            year  month  avg_nav
+-----------------------------------------------------  ----  -----  -------
+HDFC Top 100 Fund - Regular Plan - Growth              2022  1      512.54 
+HDFC Top 100 Fund - Regular Plan - Growth              2022  2      513.93 
+HDFC Top 100 Fund - Regular Plan - Growth              2022  3      522.58 
+HDFC Top 100 Fund - Regular Plan - Growth              2022  4      525.63 
+HDFC Top 100 Fund - Regular Plan - Growth              2022  5      504.31 
+HDFC Top 100 Fund - Regular Plan - Growth              2022  6      465.14 
+HDFC Top 100 Fund - Regular Plan - Growth              2022  7      436.75 
+HDFC Top 100 Fund - Regular Plan - Growth              2022  8      421.33 
+HDFC Top 100 Fund - Regular Plan - Growth              2022  9      422.18 
+HDFC Top 100 Fund - Regular Plan - Growth              2022  10     431.42 
+HDFC Top 100 Fund - Regular Plan - Growth              2022  11     463.69 
+HDFC Top 100 Fund - Regular Plan - Growth              2022  12     480.96 
+HDFC Top 100 Fund - Regular Plan - Growth              2023  1      490.97 
+HDFC Top 100 Fund - Regular Plan - Growth              2023  2      493.17 
+HDFC Top 100 Fund - Regular Plan - Growth              2023  3      546.07 
+HDFC Top 100 Fund - Regular Plan - Growth              2023  4      566.91 
+HDFC Top 100 Fund - Regular Plan - Growth              2023  5      566.01 
+HDFC Top 100 Fund - Regular Plan - Growth              2023  6      571.04 
+HDFC Top 100 Fund - Regular Plan - Growth              2023  7      578.76 
+HDFC Top 100 Fund - Regular Plan - Growth              2023  8      569.48 
+HDFC Top 100 Fund - Regular Plan - Growth              2023  9      577.04 
+HDFC Top 100 Fund - Regular Plan - Growth              2023  10     575.26 
+HDFC Top 100 Fund - Regular Plan - Growth              2023  11     573.06 
+HDFC Top 100 Fund - Regular Plan - Growth              2023  12     582.69 
+HDFC Top 100 Fund - Regular Plan - Growth              2024  1      599.32 
+HDFC Top 100 Fund - Regular Plan - Growth              2024  2      603.22 
+HDFC Top 100 Fund - Regular Plan - Growth              2024  3      635.7  
+HDFC Top 100 Fund - Regular Plan - Growth              2024  4      641.02 
+HDFC Top 100 Fund - Regular Plan - Growth              2024  5      635.88 
+HDFC Top 100 Fund - Regular Plan - Growth              2024  6      655.38 
+HDFC Top 100 Fund - Regular Plan - Growth              2024  7      644.62 
+HDFC Top 100 Fund - Regular Plan - Growth              2024  8      630.24 
+HDFC Top 100 Fund - Regular Plan - Growth              2024  9      583.04 
+HDFC Top 100 Fund - Regular Plan - Growth              2024  10     551.15 
+HDFC Top 100 Fund - Regular Plan - Growth              2024  11     564.87 
+HDFC Top 100 Fund - Regular Plan - Growth              2024  12     588.11 
+HDFC Top 100 Fund - Regular Plan - Growth              2025  1      589.08 
+HDFC Top 100 Fund - Regular Plan - Growth              2025  2      602.48 
+HDFC Top 100 Fund - Regular Plan - Growth              2025  3      619.96 
+HDFC Top 100 Fund - Regular Plan - Growth              2025  4      611.74 
+HDFC Top 100 Fund - Regular Plan - Growth              2025  5      613.66 
+HDFC Top 100 Fund - Regular Plan - Growth              2025  6      603.46 
+HDFC Top 100 Fund - Regular Plan - Growth              2025  7      602.58 
+HDFC Top 100 Fund - Regular Plan - Growth              2025  8      590.51 
+HDFC Top 100 Fund - Regular Plan - Growth              2025  9      594.96 
+HDFC Top 100 Fund - Regular Plan - Growth              2025  10     616.81 
+HDFC Top 100 Fund - Regular Plan - Growth              2025  11     601.53 
+HDFC Top 100 Fund - Regular Plan - Growth              2025  12     618.96 
+HDFC Top 100 Fund - Regular Plan - Growth              2026  1      632.39 
+HDFC Top 100 Fund - Regular Plan - Growth              2026  2      593.4  
+HDFC Top 100 Fund - Regular Plan - Growth              2026  3      588.14 
+HDFC Top 100 Fund - Regular Plan - Growth              2026  4      610.25 
+HDFC Top 100 Fund - Regular Plan - Growth              2026  5      592.43 
+HDFC Short Term Debt Fund - Regular - Growth           2022  1      26.27  
+HDFC Short Term Debt Fund - Regular - Growth           2022  2      26.45  
+HDFC Short Term Debt Fund - Regular - Growth           2022  3      26.72  
+HDFC Short Term Debt Fund - Regular - Growth           2022  4      27.04  
+HDFC Short Term Debt Fund - Regular - Growth           2022  5      27.18  
+HDFC Short Term Debt Fund - Regular - Growth           2022  6      27.34  
+HDFC Short Term Debt Fund - Regular - Growth           2022  7      27.51  
+HDFC Short Term Debt Fund - Regular - Growth           2022  8      27.6   
+HDFC Short Term Debt Fund - Regular - Growth           2022  9      27.51  
+HDFC Short Term Debt Fund - Regular - Growth           2022  10     27.28  
+HDFC Short Term Debt Fund - Regular - Growth           2022  11     27.4   
+HDFC Short Term Debt Fund - Regular - Growth           2022  12     27.48  
+HDFC Short Term Debt Fund - Regular - Growth           2023  1      27.86  
+HDFC Short Term Debt Fund - Regular - Growth           2023  2      28.14  
+HDFC Short Term Debt Fund - Regular - Growth           2023  3      28.26  
+HDFC Short Term Debt Fund - Regular - Growth           2023  4      28.27  
+HDFC Short Term Debt Fund - Regular - Growth           2023  5      28.52  
+HDFC Short Term Debt Fund - Regular - Growth           2023  6      28.22  
+HDFC Short Term Debt Fund - Regular - Growth           2023  7      27.67  
+HDFC Short Term Debt Fund - Regular - Growth           2023  8      28.18  
+HDFC Short Term Debt Fund - Regular - Growth           2023  9      28.54  
+HDFC Short Term Debt Fund - Regular - Growth           2023  10     28.6   
+HDFC Short Term Debt Fund - Regular - Growth           2023  11     28.53  
+HDFC Short Term Debt Fund - Regular - Growth           2023  12     28.4   
+HDFC Short Term Debt Fund - Regular - Growth           2024  1      28.62  
+HDFC Short Term Debt Fund - Regular - Growth           2024  2      28.49  
+HDFC Short Term Debt Fund - Regular - Growth           2024  3      28.18  
+HDFC Short Term Debt Fund - Regular - Growth           2024  4      28.11  
+HDFC Short Term Debt Fund - Regular - Growth           2024  5      28.13  
+HDFC Short Term Debt Fund - Regular - Growth           2024  6      28.52  
+HDFC Short Term Debt Fund - Regular - Growth           2024  7      28.87  
+HDFC Short Term Debt Fund - Regular - Growth           2024  8      29.02  
+HDFC Short Term Debt Fund - Regular - Growth           2024  9      29.24  
+HDFC Short Term Debt Fund - Regular - Growth           2024  10     29.28  
+HDFC Short Term Debt Fund - Regular - Growth           2024  11     29.46  
+HDFC Short Term Debt Fund - Regular - Growth           2024  12     29.56  
+HDFC Short Term Debt Fund - Regular - Growth           2025  1      29.68  
+HDFC Short Term Debt Fund - Regular - Growth           2025  2      29.85  
+HDFC Short Term Debt Fund - Regular - Growth           2025  3      30.03  
+HDFC Short Term Debt Fund - Regular - Growth           2025  4      30.22  
+HDFC Short Term Debt Fund - Regular - Growth           2025  5      30.71  
+HDFC Short Term Debt Fund - Regular - Growth           2025  6      31.03  
+HDFC Short Term Debt Fund - Regular - Growth           2025  7      31.36  
+HDFC Short Term Debt Fund - Regular - Growth           2025  8      31.76  
+HDFC Short Term Debt Fund - Regular - Growth           2025  9      31.22  
+HDFC Short Term Debt Fund - Regular - Growth           2025  10     31.66  
+HDFC Short Term Debt Fund - Regular - Growth           2025  11     32.39  
+HDFC Short Term Debt Fund - Regular - Growth           2025  12     32.42  
+HDFC Short Term Debt Fund - Regular - Growth           2026  1      32.13  
+HDFC Short Term Debt Fund - Regular - Growth           2026  2      31.97  
+HDFC Short Term Debt Fund - Regular - Growth           2026  3      31.57  
+HDFC Short Term Debt Fund - Regular - Growth           2026  4      31.93  
+HDFC Short Term Debt Fund - Regular - Growth           2026  5      31.89  
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2022  1      104.88 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2022  2      106.03 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2022  3      104.9  
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2022  4      96.87  
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2022  5      96.49  
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2022  6      99.66  
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2022  7      106.49 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2022  8      107.62 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2022  9      106.76 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2022  10     109.28 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2022  11     109.53 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2022  12     118.03 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2023  1      128.61 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2023  2      134.55 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2023  3      139.83 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2023  4      138.81 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2023  5      146.97 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2023  6      144.62 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2023  7      143.69 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2023  8      141.92 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2023  9      148.6  
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2023  10     154.54 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2023  11     156.57 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2023  12     166.59 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2024  1      168.28 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2024  2      171.1  
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2024  3      176.02 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2024  4      178.14 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2024  5      188.12 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2024  6      201.34 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2024  7      216.43 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2024  8      226.9  
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2024  9      232.32 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2024  10     246.7  
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2024  11     240.72 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2024  12     247.66 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2025  1      248.55 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2025  2      233.48 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2025  3      224.27 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2025  4      223.67 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2025  5      221.42 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2025  6      229.66 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2025  7      235.9  
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2025  8      258.76 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2025  9      259.54 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2025  10     264.69 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2025  11     259.15 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2025  12     273.93 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2026  1      295.33 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2026  2      329.92 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2026  3      340.68 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2026  4      359.26 
+HDFC Mid-Cap Opportunities Fund - Regular - Growth     2026  5      351.27 
+ABSL Frontline Equity Fund - Regular - Growth          2022  1      310.27 
+ABSL Frontline Equity Fund - Regular - Growth          2022  2      311.17 
+ABSL Frontline Equity Fund - Regular - Growth          2022  3      305.81 
+ABSL Frontline Equity Fund - Regular - Growth          2022  4      307.37 
+ABSL Frontline Equity Fund - Regular - Growth          2022  5      306.4  
+ABSL Frontline Equity Fund - Regular - Growth          2022  6      315.39 
+ABSL Frontline Equity Fund - Regular - Growth          2022  7      325.49 
+ABSL Frontline Equity Fund - Regular - Growth          2022  8      329.82 
+ABSL Frontline Equity Fund - Regular - Growth          2022  9      320.1  
+ABSL Frontline Equity Fund - Regular - Growth          2022  10     310.28 
+ABSL Frontline Equity Fund - Regular - Growth          2022  11     329.82 
+ABSL Frontline Equity Fund - Regular - Growth          2022  12     341.26 
+ABSL Frontline Equity Fund - Regular - Growth          2023  1      346.51 
+ABSL Frontline Equity Fund - Regular - Growth          2023  2      353.17 
+ABSL Frontline Equity Fund - Regular - Growth          2023  3      350.67 
+ABSL Frontline Equity Fund - Regular - Growth          2023  4      359.56 
+ABSL Frontline Equity Fund - Regular - Growth          2023  5      364.02 
+ABSL Frontline Equity Fund - Regular - Growth          2023  6      338.6  
+ABSL Frontline Equity Fund - Regular - Growth          2023  7      336.4  
+ABSL Frontline Equity Fund - Regular - Growth          2023  8      343.45 
+ABSL Frontline Equity Fund - Regular - Growth          2023  9      356.95 
+ABSL Frontline Equity Fund - Regular - Growth          2023  10     379.16 
+ABSL Frontline Equity Fund - Regular - Growth          2023  11     377.49 
+ABSL Frontline Equity Fund - Regular - Growth          2023  12     384.3  
+ABSL Frontline Equity Fund - Regular - Growth          2024  1      399.21 
+ABSL Frontline Equity Fund - Regular - Growth          2024  2      405.7  
+ABSL Frontline Equity Fund - Regular - Growth          2024  3      420.6  
+ABSL Frontline Equity Fund - Regular - Growth          2024  4      410.47 
+ABSL Frontline Equity Fund - Regular - Growth          2024  5      436.8  
+ABSL Frontline Equity Fund - Regular - Growth          2024  6      446.14 
+ABSL Frontline Equity Fund - Regular - Growth          2024  7      433.29 
+ABSL Frontline Equity Fund - Regular - Growth          2024  8      421.53 
+ABSL Frontline Equity Fund - Regular - Growth          2024  9      434.51 
+ABSL Frontline Equity Fund - Regular - Growth          2024  10     427.29 
+ABSL Frontline Equity Fund - Regular - Growth          2024  11     449.94 
+ABSL Frontline Equity Fund - Regular - Growth          2024  12     457.25 
+ABSL Frontline Equity Fund - Regular - Growth          2025  1      462.0  
+ABSL Frontline Equity Fund - Regular - Growth          2025  2      457.02 
+ABSL Frontline Equity Fund - Regular - Growth          2025  3      486.01 
+ABSL Frontline Equity Fund - Regular - Growth          2025  4      492.1  
+ABSL Frontline Equity Fund - Regular - Growth          2025  5      520.18 
+ABSL Frontline Equity Fund - Regular - Growth          2025  6      528.16 
+ABSL Frontline Equity Fund - Regular - Growth          2025  7      535.25 
+ABSL Frontline Equity Fund - Regular - Growth          2025  8      566.68 
+ABSL Frontline Equity Fund - Regular - Growth          2025  9      570.03 
+ABSL Frontline Equity Fund - Regular - Growth          2025  10     574.25 
+ABSL Frontline Equity Fund - Regular - Growth          2025  11     574.24 
+ABSL Frontline Equity Fund - Regular - Growth          2025  12     562.42 
+ABSL Frontline Equity Fund - Regular - Growth          2026  1      595.08 
+ABSL Frontline Equity Fund - Regular - Growth          2026  2      660.89 
+ABSL Frontline Equity Fund - Regular - Growth          2026  3      733.87 
+ABSL Frontline Equity Fund - Regular - Growth          2026  4      773.52 
+ABSL Frontline Equity Fund - Regular - Growth          2026  5      779.08 
+ABSL Small Cap Fund - Regular - Growth                 2022  1      38.71  
+ABSL Small Cap Fund - Regular - Growth                 2022  2      39.65  
+ABSL Small Cap Fund - Regular - Growth                 2022  3      40.23  
+ABSL Small Cap Fund - Regular - Growth                 2022  4      42.81  
+ABSL Small Cap Fund - Regular - Growth                 2022  5      40.51  
+ABSL Small Cap Fund - Regular - Growth                 2022  6      39.1   
+ABSL Small Cap Fund - Regular - Growth                 2022  7      43.85  
+ABSL Small Cap Fund - Regular - Growth                 2022  8      48.19  
+ABSL Small Cap Fund - Regular - Growth                 2022  9      51.79  
+ABSL Small Cap Fund - Regular - Growth                 2022  10     56.41  
+ABSL Small Cap Fund - Regular - Growth                 2022  11     51.3   
+ABSL Small Cap Fund - Regular - Growth                 2022  12     50.66  
+ABSL Small Cap Fund - Regular - Growth                 2023  1      52.14  
+ABSL Small Cap Fund - Regular - Growth                 2023  2      53.02  
+ABSL Small Cap Fund - Regular - Growth                 2023  3      56.67  
+ABSL Small Cap Fund - Regular - Growth                 2023  4      54.21  
+ABSL Small Cap Fund - Regular - Growth                 2023  5      59.45  
+ABSL Small Cap Fund - Regular - Growth                 2023  6      59.88  
+ABSL Small Cap Fund - Regular - Growth                 2023  7      60.91  
+ABSL Small Cap Fund - Regular - Growth                 2023  8      60.84  
+ABSL Small Cap Fund - Regular - Growth                 2023  9      57.01  
+ABSL Small Cap Fund - Regular - Growth                 2023  10     57.57  
+ABSL Small Cap Fund - Regular - Growth                 2023  11     56.64  
+ABSL Small Cap Fund - Regular - Growth                 2023  12     59.73  
+ABSL Small Cap Fund - Regular - Growth                 2024  1      58.84  
+ABSL Small Cap Fund - Regular - Growth                 2024  2      58.03  
+ABSL Small Cap Fund - Regular - Growth                 2024  3      61.39  
+ABSL Small Cap Fund - Regular - Growth                 2024  4      60.15  
+ABSL Small Cap Fund - Regular - Growth                 2024  5      67.08  
+ABSL Small Cap Fund - Regular - Growth                 2024  6      65.73  
+ABSL Small Cap Fund - Regular - Growth                 2024  7      62.87  
+ABSL Small Cap Fund - Regular - Growth                 2024  8      60.52  
+ABSL Small Cap Fund - Regular - Growth                 2024  9      64.67  
+ABSL Small Cap Fund - Regular - Growth                 2024  10     71.34  
+ABSL Small Cap Fund - Regular - Growth                 2024  11     77.26  
+ABSL Small Cap Fund - Regular - Growth                 2024  12     71.96  
+ABSL Small Cap Fund - Regular - Growth                 2025  1      72.04  
+ABSL Small Cap Fund - Regular - Growth                 2025  2      77.12  
+ABSL Small Cap Fund - Regular - Growth                 2025  3      74.29  
+ABSL Small Cap Fund - Regular - Growth                 2025  4      71.38  
+ABSL Small Cap Fund - Regular - Growth                 2025  5      73.5   
+ABSL Small Cap Fund - Regular - Growth                 2025  6      70.96  
+ABSL Small Cap Fund - Regular - Growth                 2025  7      65.23  
+ABSL Small Cap Fund - Regular - Growth                 2025  8      64.31  
+ABSL Small Cap Fund - Regular - Growth                 2025  9      62.01  
+ABSL Small Cap Fund - Regular - Growth                 2025  10     60.45  
+ABSL Small Cap Fund - Regular - Growth                 2025  11     64.79  
+ABSL Small Cap Fund - Regular - Growth                 2025  12     65.5   
+ABSL Small Cap Fund - Regular - Growth                 2026  1      63.92  
+ABSL Small Cap Fund - Regular - Growth                 2026  2      58.86  
+ABSL Small Cap Fund - Regular - Growth                 2026  3      59.43  
+ABSL Small Cap Fund - Regular - Growth                 2026  4      55.59  
+ABSL Small Cap Fund - Regular - Growth                 2026  5      53.22  
+ABSL Liquid Fund - Regular - Growth                    2022  1      311.64 
+ABSL Liquid Fund - Regular - Growth                    2022  2      313.67 
+ABSL Liquid Fund - Regular - Growth                    2022  3      315.98 
+ABSL Liquid Fund - Regular - Growth                    2022  4      317.66 
+ABSL Liquid Fund - Regular - Growth                    2022  5      319.22 
+ABSL Liquid Fund - Regular - Growth                    2022  6      320.09 
+ABSL Liquid Fund - Regular - Growth                    2022  7      321.88 
+ABSL Liquid Fund - Regular - Growth                    2022  8      324.05 
+ABSL Liquid Fund - Regular - Growth                    2022  9      325.72 
+ABSL Liquid Fund - Regular - Growth                    2022  10     327.67 
+ABSL Liquid Fund - Regular - Growth                    2022  11     329.45 
+ABSL Liquid Fund - Regular - Growth                    2022  12     331.79 
+ABSL Liquid Fund - Regular - Growth                    2023  1      334.07 
+ABSL Liquid Fund - Regular - Growth                    2023  2      335.92 
+ABSL Liquid Fund - Regular - Growth                    2023  3      337.36 
+ABSL Liquid Fund - Regular - Growth                    2023  4      338.66 
+ABSL Liquid Fund - Regular - Growth                    2023  5      340.46 
+ABSL Liquid Fund - Regular - Growth                    2023  6      342.36 
+ABSL Liquid Fund - Regular - Growth                    2023  7      344.25 
+ABSL Liquid Fund - Regular - Growth                    2023  8      346.13 
+ABSL Liquid Fund - Regular - Growth                    2023  9      346.9  
+ABSL Liquid Fund - Regular - Growth                    2023  10     348.62 
+ABSL Liquid Fund - Regular - Growth                    2023  11     350.66 
+ABSL Liquid Fund - Regular - Growth                    2023  12     352.78 
+ABSL Liquid Fund - Regular - Growth                    2024  1      354.83 
+ABSL Liquid Fund - Regular - Growth                    2024  2      356.17 
+ABSL Liquid Fund - Regular - Growth                    2024  3      358.56 
+ABSL Liquid Fund - Regular - Growth                    2024  4      360.22 
+ABSL Liquid Fund - Regular - Growth                    2024  5      361.62 
+ABSL Liquid Fund - Regular - Growth                    2024  6      363.68 
+ABSL Liquid Fund - Regular - Growth                    2024  7      365.4  
+ABSL Liquid Fund - Regular - Growth                    2024  8      366.61 
+ABSL Liquid Fund - Regular - Growth                    2024  9      368.18 
+ABSL Liquid Fund - Regular - Growth                    2024  10     370.11 
+ABSL Liquid Fund - Regular - Growth                    2024  11     372.06 
+ABSL Liquid Fund - Regular - Growth                    2024  12     373.82 
+ABSL Liquid Fund - Regular - Growth                    2025  1      375.51 
+ABSL Liquid Fund - Regular - Growth                    2025  2      377.21 
+ABSL Liquid Fund - Regular - Growth                    2025  3      378.81 
+ABSL Liquid Fund - Regular - Growth                    2025  4      379.86 
+ABSL Liquid Fund - Regular - Growth                    2025  5      381.68 
+ABSL Liquid Fund - Regular - Growth                    2025  6      383.78 
+ABSL Liquid Fund - Regular - Growth                    2025  7      385.58 
+ABSL Liquid Fund - Regular - Growth                    2025  8      387.6  
+ABSL Liquid Fund - Regular - Growth                    2025  9      389.69 
+ABSL Liquid Fund - Regular - Growth                    2025  10     392.01 
+ABSL Liquid Fund - Regular - Growth                    2025  11     394.78 
+ABSL Liquid Fund - Regular - Growth                    2025  12     397.53 
+ABSL Liquid Fund - Regular - Growth                    2026  1      399.88 
+ABSL Liquid Fund - Regular - Growth                    2026  2      402.14 
+ABSL Liquid Fund - Regular - Growth                    2026  3      404.48 
+ABSL Liquid Fund - Regular - Growth                    2026  4      406.48 
+ABSL Liquid Fund - Regular - Growth                    2026  5      408.9  
+UTI Nifty 50 Index Fund - Regular - Growth             2022  1      91.15  
+UTI Nifty 50 Index Fund - Regular - Growth             2022  2      92.2   
+UTI Nifty 50 Index Fund - Regular - Growth             2022  3      85.73  
+UTI Nifty 50 Index Fund - Regular - Growth             2022  4      88.53  
+UTI Nifty 50 Index Fund - Regular - Growth             2022  5      92.88  
+UTI Nifty 50 Index Fund - Regular - Growth             2022  6      92.58  
+UTI Nifty 50 Index Fund - Regular - Growth             2022  7      91.49  
+UTI Nifty 50 Index Fund - Regular - Growth             2022  8      93.78  
+UTI Nifty 50 Index Fund - Regular - Growth             2022  9      94.81  
+UTI Nifty 50 Index Fund - Regular - Growth             2022  10     95.04  
+UTI Nifty 50 Index Fund - Regular - Growth             2022  11     103.86 
+UTI Nifty 50 Index Fund - Regular - Growth             2022  12     102.04 
+UTI Nifty 50 Index Fund - Regular - Growth             2023  1      101.58 
+UTI Nifty 50 Index Fund - Regular - Growth             2023  2      102.17 
+UTI Nifty 50 Index Fund - Regular - Growth             2023  3      104.04 
+UTI Nifty 50 Index Fund - Regular - Growth             2023  4      105.37 
+UTI Nifty 50 Index Fund - Regular - Growth             2023  5      106.87 
+UTI Nifty 50 Index Fund - Regular - Growth             2023  6      112.1  
+UTI Nifty 50 Index Fund - Regular - Growth             2023  7      113.52 
+UTI Nifty 50 Index Fund - Regular - Growth             2023  8      113.79 
+UTI Nifty 50 Index Fund - Regular - Growth             2023  9      117.94 
+UTI Nifty 50 Index Fund - Regular - Growth             2023  10     120.89 
+UTI Nifty 50 Index Fund - Regular - Growth             2023  11     124.49 
+UTI Nifty 50 Index Fund - Regular - Growth             2023  12     129.07 
+UTI Nifty 50 Index Fund - Regular - Growth             2024  1      130.16 
+UTI Nifty 50 Index Fund - Regular - Growth             2024  2      130.44 
+UTI Nifty 50 Index Fund - Regular - Growth             2024  3      130.56 
+UTI Nifty 50 Index Fund - Regular - Growth             2024  4      127.96 
+UTI Nifty 50 Index Fund - Regular - Growth             2024  5      128.92 
+UTI Nifty 50 Index Fund - Regular - Growth             2024  6      127.48 
+UTI Nifty 50 Index Fund - Regular - Growth             2024  7      124.67 
+UTI Nifty 50 Index Fund - Regular - Growth             2024  8      125.38 
+UTI Nifty 50 Index Fund - Regular - Growth             2024  9      127.04 
+UTI Nifty 50 Index Fund - Regular - Growth             2024  10     132.31 
+UTI Nifty 50 Index Fund - Regular - Growth             2024  11     129.52 
+UTI Nifty 50 Index Fund - Regular - Growth             2024  12     130.43 
+UTI Nifty 50 Index Fund - Regular - Growth             2025  1      141.21 
+UTI Nifty 50 Index Fund - Regular - Growth             2025  2      141.59 
+UTI Nifty 50 Index Fund - Regular - Growth             2025  3      146.36 
+UTI Nifty 50 Index Fund - Regular - Growth             2025  4      153.97 
+UTI Nifty 50 Index Fund - Regular - Growth             2025  5      155.55 
+UTI Nifty 50 Index Fund - Regular - Growth             2025  6      159.02 
+UTI Nifty 50 Index Fund - Regular - Growth             2025  7      159.25 
+UTI Nifty 50 Index Fund - Regular - Growth             2025  8      158.09 
+UTI Nifty 50 Index Fund - Regular - Growth             2025  9      164.76 
+UTI Nifty 50 Index Fund - Regular - Growth             2025  10     163.53 
+UTI Nifty 50 Index Fund - Regular - Growth             2025  11     169.53 
+UTI Nifty 50 Index Fund - Regular - Growth             2025  12     173.56 
+UTI Nifty 50 Index Fund - Regular - Growth             2026  1      177.57 
+UTI Nifty 50 Index Fund - Regular - Growth             2026  2      181.22 
+UTI Nifty 50 Index Fund - Regular - Growth             2026  3      180.57 
+UTI Nifty 50 Index Fund - Regular - Growth             2026  4      179.89 
+UTI Nifty 50 Index Fund - Regular - Growth             2026  5      184.51 
+UTI Mid Cap Fund - Regular - Growth                    2022  1      122.66 
+UTI Mid Cap Fund - Regular - Growth                    2022  2      128.64 
+UTI Mid Cap Fund - Regular - Growth                    2022  3      132.32 
+UTI Mid Cap Fund - Regular - Growth                    2022  4      128.45 
+UTI Mid Cap Fund - Regular - Growth                    2022  5      127.44 
+UTI Mid Cap Fund - Regular - Growth                    2022  6      130.11 
+UTI Mid Cap Fund - Regular - Growth                    2022  7      130.37 
+UTI Mid Cap Fund - Regular - Growth                    2022  8      122.86 
+UTI Mid Cap Fund - Regular - Growth                    2022  9      122.24 
+UTI Mid Cap Fund - Regular - Growth                    2022  10     123.26 
+UTI Mid Cap Fund - Regular - Growth                    2022  11     122.4  
+UTI Mid Cap Fund - Regular - Growth                    2022  12     117.39 
+UTI Mid Cap Fund - Regular - Growth                    2023  1      119.95 
+UTI Mid Cap Fund - Regular - Growth                    2023  2      127.79 
+UTI Mid Cap Fund - Regular - Growth                    2023  3      125.11 
+UTI Mid Cap Fund - Regular - Growth                    2023  4      127.49 
+UTI Mid Cap Fund - Regular - Growth                    2023  5      124.61 
+UTI Mid Cap Fund - Regular - Growth                    2023  6      128.29 
+UTI Mid Cap Fund - Regular - Growth                    2023  7      129.02 
+UTI Mid Cap Fund - Regular - Growth                    2023  8      132.43 
+UTI Mid Cap Fund - Regular - Growth                    2023  9      131.21 
+UTI Mid Cap Fund - Regular - Growth                    2023  10     126.39 
+UTI Mid Cap Fund - Regular - Growth                    2023  11     121.27 
+UTI Mid Cap Fund - Regular - Growth                    2023  12     127.3  
+UTI Mid Cap Fund - Regular - Growth                    2024  1      131.09 
+UTI Mid Cap Fund - Regular - Growth                    2024  2      134.15 
+UTI Mid Cap Fund - Regular - Growth                    2024  3      145.7  
+UTI Mid Cap Fund - Regular - Growth                    2024  4      144.79 
+UTI Mid Cap Fund - Regular - Growth                    2024  5      141.26 
+UTI Mid Cap Fund - Regular - Growth                    2024  6      142.2  
+UTI Mid Cap Fund - Regular - Growth                    2024  7      145.12 
+UTI Mid Cap Fund - Regular - Growth                    2024  8      149.54 
+UTI Mid Cap Fund - Regular - Growth                    2024  9      161.14 
+UTI Mid Cap Fund - Regular - Growth                    2024  10     155.12 
+UTI Mid Cap Fund - Regular - Growth                    2024  11     157.52 
+UTI Mid Cap Fund - Regular - Growth                    2024  12     159.85 
+UTI Mid Cap Fund - Regular - Growth                    2025  1      164.31 
+UTI Mid Cap Fund - Regular - Growth                    2025  2      156.73 
+UTI Mid Cap Fund - Regular - Growth                    2025  3      150.19 
+UTI Mid Cap Fund - Regular - Growth                    2025  4      157.67 
+UTI Mid Cap Fund - Regular - Growth                    2025  5      154.01 
+UTI Mid Cap Fund - Regular - Growth                    2025  6      149.12 
+UTI Mid Cap Fund - Regular - Growth                    2025  7      157.29 
+UTI Mid Cap Fund - Regular - Growth                    2025  8      148.5  
+UTI Mid Cap Fund - Regular - Growth                    2025  9      149.66 
+UTI Mid Cap Fund - Regular - Growth                    2025  10     143.3  
+UTI Mid Cap Fund - Regular - Growth                    2025  11     126.37 
+UTI Mid Cap Fund - Regular - Growth                    2025  12     135.66 
+UTI Mid Cap Fund - Regular - Growth                    2026  1      142.33 
+UTI Mid Cap Fund - Regular - Growth                    2026  2      137.83 
+UTI Mid Cap Fund - Regular - Growth                    2026  3      142.22 
+UTI Mid Cap Fund - Regular - Growth                    2026  4      127.28 
+UTI Mid Cap Fund - Regular - Growth                    2026  5      125.43 
+UTI Flexi Cap Fund - Regular - Growth                  2022  1      183.29 
+UTI Flexi Cap Fund - Regular - Growth                  2022  2      176.86 
+UTI Flexi Cap Fund - Regular - Growth                  2022  3      174.73 
+UTI Flexi Cap Fund - Regular - Growth                  2022  4      171.03 
+UTI Flexi Cap Fund - Regular - Growth                  2022  5      170.29 
+UTI Flexi Cap Fund - Regular - Growth                  2022  6      157.89 
+UTI Flexi Cap Fund - Regular - Growth                  2022  7      159.21 
+UTI Flexi Cap Fund - Regular - Growth                  2022  8      155.32 
+UTI Flexi Cap Fund - Regular - Growth                  2022  9      156.69 
+UTI Flexi Cap Fund - Regular - Growth                  2022  10     165.19 
+UTI Flexi Cap Fund - Regular - Growth                  2022  11     173.2  
+UTI Flexi Cap Fund - Regular - Growth                  2022  12     175.92 
+UTI Flexi Cap Fund - Regular - Growth                  2023  1      171.31 
+UTI Flexi Cap Fund - Regular - Growth                  2023  2      177.0  
+UTI Flexi Cap Fund - Regular - Growth                  2023  3      191.08 
+UTI Flexi Cap Fund - Regular - Growth                  2023  4      196.64 
+UTI Flexi Cap Fund - Regular - Growth                  2023  5      194.75 
+UTI Flexi Cap Fund - Regular - Growth                  2023  6      191.2  
+UTI Flexi Cap Fund - Regular - Growth                  2023  7      187.76 
+UTI Flexi Cap Fund - Regular - Growth                  2023  8      189.11 
+UTI Flexi Cap Fund - Regular - Growth                  2023  9      179.31 
+UTI Flexi Cap Fund - Regular - Growth                  2023  10     182.33 
+UTI Flexi Cap Fund - Regular - Growth                  2023  11     181.0  
+UTI Flexi Cap Fund - Regular - Growth                  2023  12     184.1  
+UTI Flexi Cap Fund - Regular - Growth                  2024  1      194.63 
+UTI Flexi Cap Fund - Regular - Growth                  2024  2      213.43 
+UTI Flexi Cap Fund - Regular - Growth                  2024  3      228.22 
+UTI Flexi Cap Fund - Regular - Growth                  2024  4      222.57 
+UTI Flexi Cap Fund - Regular - Growth                  2024  5      236.12 
+UTI Flexi Cap Fund - Regular - Growth                  2024  6      238.04 
+UTI Flexi Cap Fund - Regular - Growth                  2024  7      246.06 
+UTI Flexi Cap Fund - Regular - Growth                  2024  8      232.22 
+UTI Flexi Cap Fund - Regular - Growth                  2024  9      257.23 
+UTI Flexi Cap Fund - Regular - Growth                  2024  10     254.37 
+UTI Flexi Cap Fund - Regular - Growth                  2024  11     264.66 
+UTI Flexi Cap Fund - Regular - Growth                  2024  12     267.49 
+UTI Flexi Cap Fund - Regular - Growth                  2025  1      288.82 
+UTI Flexi Cap Fund - Regular - Growth                  2025  2      295.55 
+UTI Flexi Cap Fund - Regular - Growth                  2025  3      307.38 
+UTI Flexi Cap Fund - Regular - Growth                  2025  4      311.56 
+UTI Flexi Cap Fund - Regular - Growth                  2025  5      329.84 
+UTI Flexi Cap Fund - Regular - Growth                  2025  6      344.2  
+UTI Flexi Cap Fund - Regular - Growth                  2025  7      358.29 
+UTI Flexi Cap Fund - Regular - Growth                  2025  8      390.26 
+UTI Flexi Cap Fund - Regular - Growth                  2025  9      409.57 
+UTI Flexi Cap Fund - Regular - Growth                  2025  10     400.86 
+UTI Flexi Cap Fund - Regular - Growth                  2025  11     399.75 
+UTI Flexi Cap Fund - Regular - Growth                  2025  12     392.51 
+UTI Flexi Cap Fund - Regular - Growth                  2026  1      391.52 
+UTI Flexi Cap Fund - Regular - Growth                  2026  2      393.42 
+UTI Flexi Cap Fund - Regular - Growth                  2026  3      372.88 
+UTI Flexi Cap Fund - Regular - Growth                  2026  4      375.89 
+UTI Flexi Cap Fund - Regular - Growth                  2026  5      366.54 
+Nippon India Large Cap Fund - Regular - Growth         2022  1      43.99  
+Nippon India Large Cap Fund - Regular - Growth         2022  2      46.24  
+Nippon India Large Cap Fund - Regular - Growth         2022  3      47.72  
+Nippon India Large Cap Fund - Regular - Growth         2022  4      51.42  
+Nippon India Large Cap Fund - Regular - Growth         2022  5      54.04  
+Nippon India Large Cap Fund - Regular - Growth         2022  6      53.17  
+Nippon India Large Cap Fund - Regular - Growth         2022  7      54.16  
+Nippon India Large Cap Fund - Regular - Growth         2022  8      53.09  
+Nippon India Large Cap Fund - Regular - Growth         2022  9      53.23  
+Nippon India Large Cap Fund - Regular - Growth         2022  10     53.28  
+Nippon India Large Cap Fund - Regular - Growth         2022  11     50.94  
+Nippon India Large Cap Fund - Regular - Growth         2022  12     50.74  
+Nippon India Large Cap Fund - Regular - Growth         2023  1      55.46  
+Nippon India Large Cap Fund - Regular - Growth         2023  2      58.68  
+Nippon India Large Cap Fund - Regular - Growth         2023  3      61.08  
+Nippon India Large Cap Fund - Regular - Growth         2023  4      63.05  
+Nippon India Large Cap Fund - Regular - Growth         2023  5      60.77  
+Nippon India Large Cap Fund - Regular - Growth         2023  6      64.82  
+Nippon India Large Cap Fund - Regular - Growth         2023  7      68.48  
+Nippon India Large Cap Fund - Regular - Growth         2023  8      72.29  
+Nippon India Large Cap Fund - Regular - Growth         2023  9      72.82  
+Nippon India Large Cap Fund - Regular - Growth         2023  10     75.88  
+Nippon India Large Cap Fund - Regular - Growth         2023  11     78.27  
+Nippon India Large Cap Fund - Regular - Growth         2023  12     80.2   
+Nippon India Large Cap Fund - Regular - Growth         2024  1      80.25  
+Nippon India Large Cap Fund - Regular - Growth         2024  2      78.89  
+Nippon India Large Cap Fund - Regular - Growth         2024  3      77.53  
+Nippon India Large Cap Fund - Regular - Growth         2024  4      76.12  
+Nippon India Large Cap Fund - Regular - Growth         2024  5      73.59  
+Nippon India Large Cap Fund - Regular - Growth         2024  6      70.62  
+Nippon India Large Cap Fund - Regular - Growth         2024  7      68.75  
+Nippon India Large Cap Fund - Regular - Growth         2024  8      69.94  
+Nippon India Large Cap Fund - Regular - Growth         2024  9      72.95  
+Nippon India Large Cap Fund - Regular - Growth         2024  10     73.1   
+Nippon India Large Cap Fund - Regular - Growth         2024  11     77.88  
+Nippon India Large Cap Fund - Regular - Growth         2024  12     79.13  
+Nippon India Large Cap Fund - Regular - Growth         2025  1      77.3   
+Nippon India Large Cap Fund - Regular - Growth         2025  2      78.95  
+Nippon India Large Cap Fund - Regular - Growth         2025  3      79.05  
+Nippon India Large Cap Fund - Regular - Growth         2025  4      79.25  
+Nippon India Large Cap Fund - Regular - Growth         2025  5      81.42  
+Nippon India Large Cap Fund - Regular - Growth         2025  6      89.29  
+Nippon India Large Cap Fund - Regular - Growth         2025  7      90.88  
+Nippon India Large Cap Fund - Regular - Growth         2025  8      94.62  
+Nippon India Large Cap Fund - Regular - Growth         2025  9      94.68  
+Nippon India Large Cap Fund - Regular - Growth         2025  10     97.35  
+Nippon India Large Cap Fund - Regular - Growth         2025  11     97.58  
+Nippon India Large Cap Fund - Regular - Growth         2025  12     96.03  
+Nippon India Large Cap Fund - Regular - Growth         2026  1      97.5   
+Nippon India Large Cap Fund - Regular - Growth         2026  2      100.53 
+Nippon India Large Cap Fund - Regular - Growth         2026  3      104.25 
+Nippon India Large Cap Fund - Regular - Growth         2026  4      111.72 
+Nippon India Large Cap Fund - Regular - Growth         2026  5      109.62 
+Nippon India Large Cap Fund - Direct - Growth          2022  1      46.12  
+Nippon India Large Cap Fund - Direct - Growth          2022  2      47.78  
+Nippon India Large Cap Fund - Direct - Growth          2022  3      48.96  
+Nippon India Large Cap Fund - Direct - Growth          2022  4      51.02  
+Nippon India Large Cap Fund - Direct - Growth          2022  5      52.33  
+Nippon India Large Cap Fund - Direct - Growth          2022  6      52.96  
+Nippon India Large Cap Fund - Direct - Growth          2022  7      51.57  
+Nippon India Large Cap Fund - Direct - Growth          2022  8      53.68  
+Nippon India Large Cap Fund - Direct - Growth          2022  9      54.9   
+Nippon India Large Cap Fund - Direct - Growth          2022  10     54.57  
+Nippon India Large Cap Fund - Direct - Growth          2022  11     53.37  
+Nippon India Large Cap Fund - Direct - Growth          2022  12     54.09  
+Nippon India Large Cap Fund - Direct - Growth          2023  1      53.46  
+Nippon India Large Cap Fund - Direct - Growth          2023  2      52.97  
+Nippon India Large Cap Fund - Direct - Growth          2023  3      53.09  
+Nippon India Large Cap Fund - Direct - Growth          2023  4      51.52  
+Nippon India Large Cap Fund - Direct - Growth          2023  5      51.79  
+Nippon India Large Cap Fund - Direct - Growth          2023  6      51.27  
+Nippon India Large Cap Fund - Direct - Growth          2023  7      55.06  
+Nippon India Large Cap Fund - Direct - Growth          2023  8      58.99  
+Nippon India Large Cap Fund - Direct - Growth          2023  9      58.86  
+Nippon India Large Cap Fund - Direct - Growth          2023  10     61.25  
+Nippon India Large Cap Fund - Direct - Growth          2023  11     59.46  
+Nippon India Large Cap Fund - Direct - Growth          2023  12     58.23  
+Nippon India Large Cap Fund - Direct - Growth          2024  1      53.48  
+Nippon India Large Cap Fund - Direct - Growth          2024  2      52.75  
+Nippon India Large Cap Fund - Direct - Growth          2024  3      53.01  
+Nippon India Large Cap Fund - Direct - Growth          2024  4      54.5   
+Nippon India Large Cap Fund - Direct - Growth          2024  5      55.85  
+Nippon India Large Cap Fund - Direct - Growth          2024  6      58.18  
+Nippon India Large Cap Fund - Direct - Growth          2024  7      61.79  
+Nippon India Large Cap Fund - Direct - Growth          2024  8      62.18  
+Nippon India Large Cap Fund - Direct - Growth          2024  9      61.76  
+Nippon India Large Cap Fund - Direct - Growth          2024  10     59.97  
+Nippon India Large Cap Fund - Direct - Growth          2024  11     59.27  
+Nippon India Large Cap Fund - Direct - Growth          2024  12     57.48  
+Nippon India Large Cap Fund - Direct - Growth          2025  1      62.39  
+Nippon India Large Cap Fund - Direct - Growth          2025  2      66.06  
+Nippon India Large Cap Fund - Direct - Growth          2025  3      67.99  
+Nippon India Large Cap Fund - Direct - Growth          2025  4      70.08  
+Nippon India Large Cap Fund - Direct - Growth          2025  5      70.66  
+Nippon India Large Cap Fund - Direct - Growth          2025  6      72.55  
+Nippon India Large Cap Fund - Direct - Growth          2025  7      75.25  
+Nippon India Large Cap Fund - Direct - Growth          2025  8      77.44  
+Nippon India Large Cap Fund - Direct - Growth          2025  9      78.03  
+Nippon India Large Cap Fund - Direct - Growth          2025  10     82.8   
+Nippon India Large Cap Fund - Direct - Growth          2025  11     81.57  
+Nippon India Large Cap Fund - Direct - Growth          2025  12     79.53  
+Nippon India Large Cap Fund - Direct - Growth          2026  1      82.54  
+Nippon India Large Cap Fund - Direct - Growth          2026  2      86.16  
+Nippon India Large Cap Fund - Direct - Growth          2026  3      86.17  
+Nippon India Large Cap Fund - Direct - Growth          2026  4      86.32  
+Nippon India Large Cap Fund - Direct - Growth          2026  5      89.51  
+Nippon India Small Cap Fund - Regular - Growth         2022  1      62.58  
+Nippon India Small Cap Fund - Regular - Growth         2022  2      62.68  
+Nippon India Small Cap Fund - Regular - Growth         2022  3      66.99  
+Nippon India Small Cap Fund - Regular - Growth         2022  4      71.33  
+Nippon India Small Cap Fund - Regular - Growth         2022  5      75.88  
+Nippon India Small Cap Fund - Regular - Growth         2022  6      72.67  
+Nippon India Small Cap Fund - Regular - Growth         2022  7      70.59  
+Nippon India Small Cap Fund - Regular - Growth         2022  8      71.91  
+Nippon India Small Cap Fund - Regular - Growth         2022  9      77.49  
+Nippon India Small Cap Fund - Regular - Growth         2022  10     78.11  
+Nippon India Small Cap Fund - Regular - Growth         2022  11     88.73  
+Nippon India Small Cap Fund - Regular - Growth         2022  12     93.65  
+Nippon India Small Cap Fund - Regular - Growth         2023  1      109.43 
+Nippon India Small Cap Fund - Regular - Growth         2023  2      116.61 
+Nippon India Small Cap Fund - Regular - Growth         2023  3      111.73 
+Nippon India Small Cap Fund - Regular - Growth         2023  4      118.24 
+Nippon India Small Cap Fund - Regular - Growth         2023  5      111.26 
+Nippon India Small Cap Fund - Regular - Growth         2023  6      102.11 
+Nippon India Small Cap Fund - Regular - Growth         2023  7      105.4  
+Nippon India Small Cap Fund - Regular - Growth         2023  8      100.38 
+Nippon India Small Cap Fund - Regular - Growth         2023  9      105.7  
+Nippon India Small Cap Fund - Regular - Growth         2023  10     110.6  
+Nippon India Small Cap Fund - Regular - Growth         2023  11     114.85 
+Nippon India Small Cap Fund - Regular - Growth         2023  12     102.77 
+Nippon India Small Cap Fund - Regular - Growth         2024  1      101.25 
+Nippon India Small Cap Fund - Regular - Growth         2024  2      101.7  
+Nippon India Small Cap Fund - Regular - Growth         2024  3      106.61 
+Nippon India Small Cap Fund - Regular - Growth         2024  4      117.97 
+Nippon India Small Cap Fund - Regular - Growth         2024  5      115.1  
+Nippon India Small Cap Fund - Regular - Growth         2024  6      119.28 
+Nippon India Small Cap Fund - Regular - Growth         2024  7      117.32 
+Nippon India Small Cap Fund - Regular - Growth         2024  8      119.09 
+Nippon India Small Cap Fund - Regular - Growth         2024  9      112.92 
+Nippon India Small Cap Fund - Regular - Growth         2024  10     109.06 
+Nippon India Small Cap Fund - Regular - Growth         2024  11     109.62 
+Nippon India Small Cap Fund - Regular - Growth         2024  12     107.25 
+Nippon India Small Cap Fund - Regular - Growth         2025  1      109.27 
+Nippon India Small Cap Fund - Regular - Growth         2025  2      116.38 
+Nippon India Small Cap Fund - Regular - Growth         2025  3      116.1  
+Nippon India Small Cap Fund - Regular - Growth         2025  4      122.11 
+Nippon India Small Cap Fund - Regular - Growth         2025  5      120.17 
+Nippon India Small Cap Fund - Regular - Growth         2025  6      112.81 
+Nippon India Small Cap Fund - Regular - Growth         2025  7      103.92 
+Nippon India Small Cap Fund - Regular - Growth         2025  8      101.78 
+Nippon India Small Cap Fund - Regular - Growth         2025  9      104.41 
+Nippon India Small Cap Fund - Regular - Growth         2025  10     105.78 
+Nippon India Small Cap Fund - Regular - Growth         2025  11     110.6  
+Nippon India Small Cap Fund - Regular - Growth         2025  12     110.68 
+Nippon India Small Cap Fund - Regular - Growth         2026  1      108.06 
+Nippon India Small Cap Fund - Regular - Growth         2026  2      100.54 
+Nippon India Small Cap Fund - Regular - Growth         2026  3      110.78 
+Nippon India Small Cap Fund - Regular - Growth         2026  4      126.16 
+Nippon India Small Cap Fund - Regular - Growth         2026  5      135.21 
+Nippon India ETF Nifty 50 BeES                         2022  1      162.51 
+Nippon India ETF Nifty 50 BeES                         2022  2      162.65 
+Nippon India ETF Nifty 50 BeES                         2022  3      162.94 
+Nippon India ETF Nifty 50 BeES                         2022  4      164.65 
+Nippon India ETF Nifty 50 BeES                         2022  5      160.04 
+Nippon India ETF Nifty 50 BeES                         2022  6      155.96 
+Nippon India ETF Nifty 50 BeES                         2022  7      158.64 
+Nippon India ETF Nifty 50 BeES                         2022  8      160.67 
+Nippon India ETF Nifty 50 BeES                         2022  9      162.65 
+Nippon India ETF Nifty 50 BeES                         2022  10     158.54 
+Nippon India ETF Nifty 50 BeES                         2022  11     156.63 
+Nippon India ETF Nifty 50 BeES                         2022  12     163.2  
+Nippon India ETF Nifty 50 BeES                         2023  1      170.63 
+Nippon India ETF Nifty 50 BeES                         2023  2      176.91 
+Nippon India ETF Nifty 50 BeES                         2023  3      184.89 
+Nippon India ETF Nifty 50 BeES                         2023  4      189.58 
+Nippon India ETF Nifty 50 BeES                         2023  5      188.57 
+Nippon India ETF Nifty 50 BeES                         2023  6      203.49 
+Nippon India ETF Nifty 50 BeES                         2023  7      210.01 
+Nippon India ETF Nifty 50 BeES                         2023  8      214.68 
+Nippon India ETF Nifty 50 BeES                         2023  9      211.1  
+Nippon India ETF Nifty 50 BeES                         2023  10     208.37 
+Nippon India ETF Nifty 50 BeES                         2023  11     221.32 
+Nippon India ETF Nifty 50 BeES                         2023  12     223.05 
+Nippon India ETF Nifty 50 BeES                         2024  1      221.93 
+Nippon India ETF Nifty 50 BeES                         2024  2      218.14 
+Nippon India ETF Nifty 50 BeES                         2024  3      220.89 
+Nippon India ETF Nifty 50 BeES                         2024  4      224.93 
+Nippon India ETF Nifty 50 BeES                         2024  5      224.84 
+Nippon India ETF Nifty 50 BeES                         2024  6      222.72 
+Nippon India ETF Nifty 50 BeES                         2024  7      226.82 
+Nippon India ETF Nifty 50 BeES                         2024  8      243.26 
+Nippon India ETF Nifty 50 BeES                         2024  9      247.14 
+Nippon India ETF Nifty 50 BeES                         2024  10     248.6  
+Nippon India ETF Nifty 50 BeES                         2024  11     255.4  
+Nippon India ETF Nifty 50 BeES                         2024  12     247.9  
+Nippon India ETF Nifty 50 BeES                         2025  1      249.96 
+Nippon India ETF Nifty 50 BeES                         2025  2      259.21 
+Nippon India ETF Nifty 50 BeES                         2025  3      262.26 
+Nippon India ETF Nifty 50 BeES                         2025  4      263.97 
+Nippon India ETF Nifty 50 BeES                         2025  5      259.18 
+Nippon India ETF Nifty 50 BeES                         2025  6      265.41 
+Nippon India ETF Nifty 50 BeES                         2025  7      283.03 
+Nippon India ETF Nifty 50 BeES                         2025  8      293.23 
+Nippon India ETF Nifty 50 BeES                         2025  9      293.27 
+Nippon India ETF Nifty 50 BeES                         2025  10     292.01 
+Nippon India ETF Nifty 50 BeES                         2025  11     304.23 
+Nippon India ETF Nifty 50 BeES                         2025  12     314.43 
+Nippon India ETF Nifty 50 BeES                         2026  1      326.38 
+Nippon India ETF Nifty 50 BeES                         2026  2      327.46 
+Nippon India ETF Nifty 50 BeES                         2026  3      322.88 
+Nippon India ETF Nifty 50 BeES                         2026  4      321.4  
+Nippon India ETF Nifty 50 BeES                         2026  5      326.56 
+Nippon India Gilt Securities Fund - Regular - Growth   2022  1      30.34  
+Nippon India Gilt Securities Fund - Regular - Growth   2022  2      30.78  
+Nippon India Gilt Securities Fund - Regular - Growth   2022  3      31.26  
+Nippon India Gilt Securities Fund - Regular - Growth   2022  4      32.01  
+Nippon India Gilt Securities Fund - Regular - Growth   2022  5      32.63  
+Nippon India Gilt Securities Fund - Regular - Growth   2022  6      32.44  
+Nippon India Gilt Securities Fund - Regular - Growth   2022  7      32.89  
+Nippon India Gilt Securities Fund - Regular - Growth   2022  8      33.03  
+Nippon India Gilt Securities Fund - Regular - Growth   2022  9      32.91  
+Nippon India Gilt Securities Fund - Regular - Growth   2022  10     33.28  
+Nippon India Gilt Securities Fund - Regular - Growth   2022  11     33.46  
+Nippon India Gilt Securities Fund - Regular - Growth   2022  12     33.68  
+Nippon India Gilt Securities Fund - Regular - Growth   2023  1      33.85  
+Nippon India Gilt Securities Fund - Regular - Growth   2023  2      33.96  
+Nippon India Gilt Securities Fund - Regular - Growth   2023  3      33.88  
+Nippon India Gilt Securities Fund - Regular - Growth   2023  4      33.62  
+Nippon India Gilt Securities Fund - Regular - Growth   2023  5      33.5   
+Nippon India Gilt Securities Fund - Regular - Growth   2023  6      33.87  
+Nippon India Gilt Securities Fund - Regular - Growth   2023  7      33.41  
+Nippon India Gilt Securities Fund - Regular - Growth   2023  8      32.72  
+Nippon India Gilt Securities Fund - Regular - Growth   2023  9      32.49  
+Nippon India Gilt Securities Fund - Regular - Growth   2023  10     32.36  
+Nippon India Gilt Securities Fund - Regular - Growth   2023  11     32.45  
+Nippon India Gilt Securities Fund - Regular - Growth   2023  12     32.39  
+Nippon India Gilt Securities Fund - Regular - Growth   2024  1      31.93  
+Nippon India Gilt Securities Fund - Regular - Growth   2024  2      31.51  
+Nippon India Gilt Securities Fund - Regular - Growth   2024  3      31.87  
+Nippon India Gilt Securities Fund - Regular - Growth   2024  4      32.07  
+Nippon India Gilt Securities Fund - Regular - Growth   2024  5      32.19  
+Nippon India Gilt Securities Fund - Regular - Growth   2024  6      31.84  
+Nippon India Gilt Securities Fund - Regular - Growth   2024  7      32.04  
+Nippon India Gilt Securities Fund - Regular - Growth   2024  8      32.69  
+Nippon India Gilt Securities Fund - Regular - Growth   2024  9      33.03  
+Nippon India Gilt Securities Fund - Regular - Growth   2024  10     33.7   
+Nippon India Gilt Securities Fund - Regular - Growth   2024  11     34.68  
+Nippon India Gilt Securities Fund - Regular - Growth   2024  12     34.7   
+Nippon India Gilt Securities Fund - Regular - Growth   2025  1      34.5   
+Nippon India Gilt Securities Fund - Regular - Growth   2025  2      34.09  
+Nippon India Gilt Securities Fund - Regular - Growth   2025  3      33.49  
+Nippon India Gilt Securities Fund - Regular - Growth   2025  4      33.92  
+Nippon India Gilt Securities Fund - Regular - Growth   2025  5      34.16  
+Nippon India Gilt Securities Fund - Regular - Growth   2025  6      34.23  
+Nippon India Gilt Securities Fund - Regular - Growth   2025  7      34.13  
+Nippon India Gilt Securities Fund - Regular - Growth   2025  8      34.78  
+Nippon India Gilt Securities Fund - Regular - Growth   2025  9      35.07  
+Nippon India Gilt Securities Fund - Regular - Growth   2025  10     35.15  
+Nippon India Gilt Securities Fund - Regular - Growth   2025  11     35.86  
+Nippon India Gilt Securities Fund - Regular - Growth   2025  12     36.55  
+Nippon India Gilt Securities Fund - Regular - Growth   2026  1      37.13  
+Nippon India Gilt Securities Fund - Regular - Growth   2026  2      37.34  
+Nippon India Gilt Securities Fund - Regular - Growth   2026  3      37.16  
+Nippon India Gilt Securities Fund - Regular - Growth   2026  4      37.12  
+Nippon India Gilt Securities Fund - Regular - Growth   2026  5      37.49  
+Axis Bluechip Fund - Regular - Growth                  2022  1      38.85  
+Axis Bluechip Fund - Regular - Growth                  2022  2      39.87  
+Axis Bluechip Fund - Regular - Growth                  2022  3      38.18  
+Axis Bluechip Fund - Regular - Growth                  2022  4      36.06  
+Axis Bluechip Fund - Regular - Growth                  2022  5      36.2   
+Axis Bluechip Fund - Regular - Growth                  2022  6      36.94  
+Axis Bluechip Fund - Regular - Growth                  2022  7      37.7   
+Axis Bluechip Fund - Regular - Growth                  2022  8      38.36  
+Axis Bluechip Fund - Regular - Growth                  2022  9      39.95  
+Axis Bluechip Fund - Regular - Growth                  2022  10     42.76  
+Axis Bluechip Fund - Regular - Growth                  2022  11     44.49  
+Axis Bluechip Fund - Regular - Growth                  2022  12     46.01  
+Axis Bluechip Fund - Regular - Growth                  2023  1      46.28  
+Axis Bluechip Fund - Regular - Growth                  2023  2      46.7   
+Axis Bluechip Fund - Regular - Growth                  2023  3      46.35  
+Axis Bluechip Fund - Regular - Growth                  2023  4      47.66  
+Axis Bluechip Fund - Regular - Growth                  2023  5      49.33  
+Axis Bluechip Fund - Regular - Growth                  2023  6      49.28  
+Axis Bluechip Fund - Regular - Growth                  2023  7      50.6   
+Axis Bluechip Fund - Regular - Growth                  2023  8      51.61  
+Axis Bluechip Fund - Regular - Growth                  2023  9      52.28  
+Axis Bluechip Fund - Regular - Growth                  2023  10     53.57  
+Axis Bluechip Fund - Regular - Growth                  2023  11     52.39  
+Axis Bluechip Fund - Regular - Growth                  2023  12     52.49  
+Axis Bluechip Fund - Regular - Growth                  2024  1      51.84  
+Axis Bluechip Fund - Regular - Growth                  2024  2      50.68  
+Axis Bluechip Fund - Regular - Growth                  2024  3      50.97  
+Axis Bluechip Fund - Regular - Growth                  2024  4      50.42  
+Axis Bluechip Fund - Regular - Growth                  2024  5      49.7   
+Axis Bluechip Fund - Regular - Growth                  2024  6      49.58  
+Axis Bluechip Fund - Regular - Growth                  2024  7      50.41  
+Axis Bluechip Fund - Regular - Growth                  2024  8      50.23  
+Axis Bluechip Fund - Regular - Growth                  2024  9      49.54  
+Axis Bluechip Fund - Regular - Growth                  2024  10     50.68  
+Axis Bluechip Fund - Regular - Growth                  2024  11     49.99  
+Axis Bluechip Fund - Regular - Growth                  2024  12     48.47  
+Axis Bluechip Fund - Regular - Growth                  2025  1      48.85  
+Axis Bluechip Fund - Regular - Growth                  2025  2      48.51  
+Axis Bluechip Fund - Regular - Growth                  2025  3      48.26  
+Axis Bluechip Fund - Regular - Growth                  2025  4      47.68  
+Axis Bluechip Fund - Regular - Growth                  2025  5      50.11  
+Axis Bluechip Fund - Regular - Growth                  2025  6      49.8   
+Axis Bluechip Fund - Regular - Growth                  2025  7      51.45  
+Axis Bluechip Fund - Regular - Growth                  2025  8      52.1   
+Axis Bluechip Fund - Regular - Growth                  2025  9      50.04  
+Axis Bluechip Fund - Regular - Growth                  2025  10     51.48  
+Axis Bluechip Fund - Regular - Growth                  2025  11     52.03  
+Axis Bluechip Fund - Regular - Growth                  2025  12     53.32  
+Axis Bluechip Fund - Regular - Growth                  2026  1      55.66  
+Axis Bluechip Fund - Regular - Growth                  2026  2      55.03  
+Axis Bluechip Fund - Regular - Growth                  2026  3      51.43  
+Axis Bluechip Fund - Regular - Growth                  2026  4      51.93  
+Axis Bluechip Fund - Regular - Growth                  2026  5      50.68  
+Axis Bluechip Fund - Direct - Growth                   2022  1      40.55  
+Axis Bluechip Fund - Direct - Growth                   2022  2      40.96  
+Axis Bluechip Fund - Direct - Growth                   2022  3      39.68  
+Axis Bluechip Fund - Direct - Growth                   2022  4      39.23  
+Axis Bluechip Fund - Direct - Growth                   2022  5      37.9   
+Axis Bluechip Fund - Direct - Growth                   2022  6      38.3   
+Axis Bluechip Fund - Direct - Growth                   2022  7      35.96  
+Axis Bluechip Fund - Direct - Growth                   2022  8      35.77  
+Axis Bluechip Fund - Direct - Growth                   2022  9      36.97  
+Axis Bluechip Fund - Direct - Growth                   2022  10     36.4   
+Axis Bluechip Fund - Direct - Growth                   2022  11     36.43  
+Axis Bluechip Fund - Direct - Growth                   2022  12     35.57  
+Axis Bluechip Fund - Direct - Growth                   2023  1      35.4   
+Axis Bluechip Fund - Direct - Growth                   2023  2      34.78  
+Axis Bluechip Fund - Direct - Growth                   2023  3      34.73  
+Axis Bluechip Fund - Direct - Growth                   2023  4      34.96  
+Axis Bluechip Fund - Direct - Growth                   2023  5      33.65  
+Axis Bluechip Fund - Direct - Growth                   2023  6      33.76  
+Axis Bluechip Fund - Direct - Growth                   2023  7      34.32  
+Axis Bluechip Fund - Direct - Growth                   2023  8      35.9   
+Axis Bluechip Fund - Direct - Growth                   2023  9      38.65  
+Axis Bluechip Fund - Direct - Growth                   2023  10     38.06  
+Axis Bluechip Fund - Direct - Growth                   2023  11     38.68  
+Axis Bluechip Fund - Direct - Growth                   2023  12     41.03  
+Axis Bluechip Fund - Direct - Growth                   2024  1      42.08  
+Axis Bluechip Fund - Direct - Growth                   2024  2      43.0   
+Axis Bluechip Fund - Direct - Growth                   2024  3      44.67  
+Axis Bluechip Fund - Direct - Growth                   2024  4      45.56  
+Axis Bluechip Fund - Direct - Growth                   2024  5      45.78  
+Axis Bluechip Fund - Direct - Growth                   2024  6      47.88  
+Axis Bluechip Fund - Direct - Growth                   2024  7      45.95  
+Axis Bluechip Fund - Direct - Growth                   2024  8      45.9   
+Axis Bluechip Fund - Direct - Growth                   2024  9      47.53  
+Axis Bluechip Fund - Direct - Growth                   2024  10     48.45  
+Axis Bluechip Fund - Direct - Growth                   2024  11     48.08  
+Axis Bluechip Fund - Direct - Growth                   2024  12     47.35  
+Axis Bluechip Fund - Direct - Growth                   2025  1      45.48  
+Axis Bluechip Fund - Direct - Growth                   2025  2      45.9   
+Axis Bluechip Fund - Direct - Growth                   2025  3      49.87  
+Axis Bluechip Fund - Direct - Growth                   2025  4      48.27  
+Axis Bluechip Fund - Direct - Growth                   2025  5      47.97  
+Axis Bluechip Fund - Direct - Growth                   2025  6      49.76  
+Axis Bluechip Fund - Direct - Growth                   2025  7      51.15  
+Axis Bluechip Fund - Direct - Growth                   2025  8      53.73  
+Axis Bluechip Fund - Direct - Growth                   2025  9      53.2   
+Axis Bluechip Fund - Direct - Growth                   2025  10     53.0   
+Axis Bluechip Fund - Direct - Growth                   2025  11     56.13  
+Axis Bluechip Fund - Direct - Growth                   2025  12     57.73  
+Axis Bluechip Fund - Direct - Growth                   2026  1      55.42  
+Axis Bluechip Fund - Direct - Growth                   2026  2      52.38  
+Axis Bluechip Fund - Direct - Growth                   2026  3      51.41  
+Axis Bluechip Fund - Direct - Growth                   2026  4      52.95  
+Axis Bluechip Fund - Direct - Growth                   2026  5      56.38  
+Axis Midcap Fund - Regular - Growth                    2022  1      67.54  
+Axis Midcap Fund - Regular - Growth                    2022  2      70.08  
+Axis Midcap Fund - Regular - Growth                    2022  3      72.79  
+Axis Midcap Fund - Regular - Growth                    2022  4      73.99  
+Axis Midcap Fund - Regular - Growth                    2022  5      72.04  
+Axis Midcap Fund - Regular - Growth                    2022  6      66.68  
+Axis Midcap Fund - Regular - Growth                    2022  7      65.68  
+Axis Midcap Fund - Regular - Growth                    2022  8      64.66  
+Axis Midcap Fund - Regular - Growth                    2022  9      67.85  
+Axis Midcap Fund - Regular - Growth                    2022  10     66.2   
+Axis Midcap Fund - Regular - Growth                    2022  11     69.55  
+Axis Midcap Fund - Regular - Growth                    2022  12     71.89  
+Axis Midcap Fund - Regular - Growth                    2023  1      77.78  
+Axis Midcap Fund - Regular - Growth                    2023  2      82.25  
+Axis Midcap Fund - Regular - Growth                    2023  3      84.37  
+Axis Midcap Fund - Regular - Growth                    2023  4      85.8   
+Axis Midcap Fund - Regular - Growth                    2023  5      83.55  
+Axis Midcap Fund - Regular - Growth                    2023  6      80.16  
+Axis Midcap Fund - Regular - Growth                    2023  7      82.8   
+Axis Midcap Fund - Regular - Growth                    2023  8      86.9   
+Axis Midcap Fund - Regular - Growth                    2023  9      91.64  
+Axis Midcap Fund - Regular - Growth                    2023  10     100.04 
+Axis Midcap Fund - Regular - Growth                    2023  11     105.72 
+Axis Midcap Fund - Regular - Growth                    2023  12     104.67 
+Axis Midcap Fund - Regular - Growth                    2024  1      104.21 
+Axis Midcap Fund - Regular - Growth                    2024  2      101.52 
+Axis Midcap Fund - Regular - Growth                    2024  3      104.1  
+Axis Midcap Fund - Regular - Growth                    2024  4      111.04 
+Axis Midcap Fund - Regular - Growth                    2024  5      117.56 
+Axis Midcap Fund - Regular - Growth                    2024  6      117.19 
+Axis Midcap Fund - Regular - Growth                    2024  7      124.92 
+Axis Midcap Fund - Regular - Growth                    2024  8      132.94 
+Axis Midcap Fund - Regular - Growth                    2024  9      134.45 
+Axis Midcap Fund - Regular - Growth                    2024  10     138.71 
+Axis Midcap Fund - Regular - Growth                    2024  11     159.13 
+Axis Midcap Fund - Regular - Growth                    2024  12     150.71 
+Axis Midcap Fund - Regular - Growth                    2025  1      155.38 
+Axis Midcap Fund - Regular - Growth                    2025  2      170.08 
+Axis Midcap Fund - Regular - Growth                    2025  3      165.04 
+Axis Midcap Fund - Regular - Growth                    2025  4      158.3  
+Axis Midcap Fund - Regular - Growth                    2025  5      164.07 
+Axis Midcap Fund - Regular - Growth                    2025  6      162.35 
+Axis Midcap Fund - Regular - Growth                    2025  7      164.81 
+Axis Midcap Fund - Regular - Growth                    2025  8      164.64 
+Axis Midcap Fund - Regular - Growth                    2025  9      170.82 
+Axis Midcap Fund - Regular - Growth                    2025  10     188.05 
+Axis Midcap Fund - Regular - Growth                    2025  11     198.22 
+Axis Midcap Fund - Regular - Growth                    2025  12     201.56 
+Axis Midcap Fund - Regular - Growth                    2026  1      190.5  
+Axis Midcap Fund - Regular - Growth                    2026  2      202.96 
+Axis Midcap Fund - Regular - Growth                    2026  3      200.64 
+Axis Midcap Fund - Regular - Growth                    2026  4      192.63 
+Axis Midcap Fund - Regular - Growth                    2026  5      198.3  
+Axis Small Cap Fund - Regular - Growth                 2022  1      52.81  
+Axis Small Cap Fund - Regular - Growth                 2022  2      49.64  
+Axis Small Cap Fund - Regular - Growth                 2022  3      52.44  
+Axis Small Cap Fund - Regular - Growth                 2022  4      53.5   
+Axis Small Cap Fund - Regular - Growth                 2022  5      58.18  
+Axis Small Cap Fund - Regular - Growth                 2022  6      65.76  
+Axis Small Cap Fund - Regular - Growth                 2022  7      75.76  
+Axis Small Cap Fund - Regular - Growth                 2022  8      71.12  
+Axis Small Cap Fund - Regular - Growth                 2022  9      74.56  
+Axis Small Cap Fund - Regular - Growth                 2022  10     77.26  
+Axis Small Cap Fund - Regular - Growth                 2022  11     74.16  
+Axis Small Cap Fund - Regular - Growth                 2022  12     74.74  
+Axis Small Cap Fund - Regular - Growth                 2023  1      78.02  
+Axis Small Cap Fund - Regular - Growth                 2023  2      79.51  
+Axis Small Cap Fund - Regular - Growth                 2023  3      85.31  
+Axis Small Cap Fund - Regular - Growth                 2023  4      80.27  
+Axis Small Cap Fund - Regular - Growth                 2023  5      81.8   
+Axis Small Cap Fund - Regular - Growth                 2023  6      80.69  
+Axis Small Cap Fund - Regular - Growth                 2023  7      77.81  
+Axis Small Cap Fund - Regular - Growth                 2023  8      85.98  
+Axis Small Cap Fund - Regular - Growth                 2023  9      91.74  
+Axis Small Cap Fund - Regular - Growth                 2023  10     94.38  
+Axis Small Cap Fund - Regular - Growth                 2023  11     90.09  
+Axis Small Cap Fund - Regular - Growth                 2023  12     78.8   
+Axis Small Cap Fund - Regular - Growth                 2024  1      73.95  
+Axis Small Cap Fund - Regular - Growth                 2024  2      71.58  
+Axis Small Cap Fund - Regular - Growth                 2024  3      75.3   
+Axis Small Cap Fund - Regular - Growth                 2024  4      76.67  
+Axis Small Cap Fund - Regular - Growth                 2024  5      75.09  
+Axis Small Cap Fund - Regular - Growth                 2024  6      70.95  
+Axis Small Cap Fund - Regular - Growth                 2024  7      73.01  
+Axis Small Cap Fund - Regular - Growth                 2024  8      73.24  
+Axis Small Cap Fund - Regular - Growth                 2024  9      74.6   
+Axis Small Cap Fund - Regular - Growth                 2024  10     78.51  
+Axis Small Cap Fund - Regular - Growth                 2024  11     80.88  
+Axis Small Cap Fund - Regular - Growth                 2024  12     75.38  
+Axis Small Cap Fund - Regular - Growth                 2025  1      78.8   
+Axis Small Cap Fund - Regular - Growth                 2025  2      79.64  
+Axis Small Cap Fund - Regular - Growth                 2025  3      90.58  
+Axis Small Cap Fund - Regular - Growth                 2025  4      94.25  
+Axis Small Cap Fund - Regular - Growth                 2025  5      102.71 
+Axis Small Cap Fund - Regular - Growth                 2025  6      97.35  
+Axis Small Cap Fund - Regular - Growth                 2025  7      86.65  
+Axis Small Cap Fund - Regular - Growth                 2025  8      85.13  
+Axis Small Cap Fund - Regular - Growth                 2025  9      73.75  
+Axis Small Cap Fund - Regular - Growth                 2025  10     72.55  
+Axis Small Cap Fund - Regular - Growth                 2025  11     72.92  
+Axis Small Cap Fund - Regular - Growth                 2025  12     68.87  
+Axis Small Cap Fund - Regular - Growth                 2026  1      66.94  
+Axis Small Cap Fund - Regular - Growth                 2026  2      66.47  
+Axis Small Cap Fund - Regular - Growth                 2026  3      68.03  
+Axis Small Cap Fund - Regular - Growth                 2026  4      63.92  
+Axis Small Cap Fund - Regular - Growth                 2026  5      54.57  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2022  1      42.43  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2022  2      42.45  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2022  3      42.25  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2022  4      42.66  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2022  5      42.79  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2022  6      43.62  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2022  7      43.95  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2022  8      44.18  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2022  9      43.98  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2022  10     43.33  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2022  11     43.38  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2022  12     43.58  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2023  1      43.95  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2023  2      44.2   
+SBI Magnum Gilt Fund - Regular Plan - Growth           2023  3      44.12  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2023  4      45.02  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2023  5      45.64  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2023  6      45.74  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2023  7      46.27  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2023  8      46.62  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2023  9      47.61  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2023  10     47.79  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2023  11     48.3   
+SBI Magnum Gilt Fund - Regular Plan - Growth           2023  12     48.57  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2024  1      48.72  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2024  2      49.39  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2024  3      49.4   
+SBI Magnum Gilt Fund - Regular Plan - Growth           2024  4      49.24  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2024  5      49.82  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2024  6      50.84  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2024  7      50.77  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2024  8      51.43  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2024  9      52.23  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2024  10     52.11  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2024  11     51.69  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2024  12     51.25  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2025  1      51.1   
+SBI Magnum Gilt Fund - Regular Plan - Growth           2025  2      50.72  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2025  3      50.45  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2025  4      50.56  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2025  5      51.12  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2025  6      51.48  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2025  7      51.33  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2025  8      52.19  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2025  9      52.79  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2025  10     52.98  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2025  11     53.48  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2025  12     53.75  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2026  1      54.35  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2026  2      54.77  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2026  3      54.61  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2026  4      54.72  
+SBI Magnum Gilt Fund - Regular Plan - Growth           2026  5      54.46  
+SBI Bluechip Fund - Regular Plan - Growth              2022  1      55.09  
+SBI Bluechip Fund - Regular Plan - Growth              2022  2      52.48  
+SBI Bluechip Fund - Regular Plan - Growth              2022  3      50.84  
+SBI Bluechip Fund - Regular Plan - Growth              2022  4      52.04  
+SBI Bluechip Fund - Regular Plan - Growth              2022  5      51.89  
+SBI Bluechip Fund - Regular Plan - Growth              2022  6      52.68  
+SBI Bluechip Fund - Regular Plan - Growth              2022  7      52.69  
+SBI Bluechip Fund - Regular Plan - Growth              2022  8      53.77  
+SBI Bluechip Fund - Regular Plan - Growth              2022  9      56.55  
+SBI Bluechip Fund - Regular Plan - Growth              2022  10     57.88  
+SBI Bluechip Fund - Regular Plan - Growth              2022  11     60.85  
+SBI Bluechip Fund - Regular Plan - Growth              2022  12     61.35  
+SBI Bluechip Fund - Regular Plan - Growth              2023  1      60.27  
+SBI Bluechip Fund - Regular Plan - Growth              2023  2      61.13  
+SBI Bluechip Fund - Regular Plan - Growth              2023  3      64.59  
+SBI Bluechip Fund - Regular Plan - Growth              2023  4      67.36  
+SBI Bluechip Fund - Regular Plan - Growth              2023  5      66.21  
+SBI Bluechip Fund - Regular Plan - Growth              2023  6      69.62  
+SBI Bluechip Fund - Regular Plan - Growth              2023  7      70.83  
+SBI Bluechip Fund - Regular Plan - Growth              2023  8      73.76  
+SBI Bluechip Fund - Regular Plan - Growth              2023  9      74.03  
+SBI Bluechip Fund - Regular Plan - Growth              2023  10     71.21  
+SBI Bluechip Fund - Regular Plan - Growth              2023  11     72.89  
+SBI Bluechip Fund - Regular Plan - Growth              2023  12     72.19  
+SBI Bluechip Fund - Regular Plan - Growth              2024  1      68.34  
+SBI Bluechip Fund - Regular Plan - Growth              2024  2      66.87  
+SBI Bluechip Fund - Regular Plan - Growth              2024  3      67.37  
+SBI Bluechip Fund - Regular Plan - Growth              2024  4      69.21  
+SBI Bluechip Fund - Regular Plan - Growth              2024  5      72.88  
+SBI Bluechip Fund - Regular Plan - Growth              2024  6      73.65  
+SBI Bluechip Fund - Regular Plan - Growth              2024  7      73.65  
+SBI Bluechip Fund - Regular Plan - Growth              2024  8      72.63  
+SBI Bluechip Fund - Regular Plan - Growth              2024  9      73.04  
+SBI Bluechip Fund - Regular Plan - Growth              2024  10     72.59  
+SBI Bluechip Fund - Regular Plan - Growth              2024  11     71.39  
+SBI Bluechip Fund - Regular Plan - Growth              2024  12     74.39  
+SBI Bluechip Fund - Regular Plan - Growth              2025  1      77.03  
+SBI Bluechip Fund - Regular Plan - Growth              2025  2      78.76  
+SBI Bluechip Fund - Regular Plan - Growth              2025  3      81.97  
+SBI Bluechip Fund - Regular Plan - Growth              2025  4      84.12  
+SBI Bluechip Fund - Regular Plan - Growth              2025  5      88.94  
+SBI Bluechip Fund - Regular Plan - Growth              2025  6      99.58  
+SBI Bluechip Fund - Regular Plan - Growth              2025  7      106.16 
+SBI Bluechip Fund - Regular Plan - Growth              2025  8      104.99 
+SBI Bluechip Fund - Regular Plan - Growth              2025  9      110.54 
+SBI Bluechip Fund - Regular Plan - Growth              2025  10     107.12 
+SBI Bluechip Fund - Regular Plan - Growth              2025  11     113.71 
+SBI Bluechip Fund - Regular Plan - Growth              2025  12     121.16 
+SBI Bluechip Fund - Regular Plan - Growth              2026  1      126.87 
+SBI Bluechip Fund - Regular Plan - Growth              2026  2      124.63 
+SBI Bluechip Fund - Regular Plan - Growth              2026  3      129.99 
+SBI Bluechip Fund - Regular Plan - Growth              2026  4      137.73 
+SBI Bluechip Fund - Regular Plan - Growth              2026  5      148.4  
+SBI Bluechip Fund - Direct Plan - Growth               2022  1      58.74  
+SBI Bluechip Fund - Direct Plan - Growth               2022  2      60.49  
+SBI Bluechip Fund - Direct Plan - Growth               2022  3      59.02  
+SBI Bluechip Fund - Direct Plan - Growth               2022  4      60.13  
+SBI Bluechip Fund - Direct Plan - Growth               2022  5      62.89  
+SBI Bluechip Fund - Direct Plan - Growth               2022  6      62.78  
+SBI Bluechip Fund - Direct Plan - Growth               2022  7      64.34  
+SBI Bluechip Fund - Direct Plan - Growth               2022  8      65.98  
+SBI Bluechip Fund - Direct Plan - Growth               2022  9      66.39  
+SBI Bluechip Fund - Direct Plan - Growth               2022  10     64.16  
+SBI Bluechip Fund - Direct Plan - Growth               2022  11     63.2   
+SBI Bluechip Fund - Direct Plan - Growth               2022  12     67.07  
+SBI Bluechip Fund - Direct Plan - Growth               2023  1      71.39  
+SBI Bluechip Fund - Direct Plan - Growth               2023  2      74.59  
+SBI Bluechip Fund - Direct Plan - Growth               2023  3      80.21  
+SBI Bluechip Fund - Direct Plan - Growth               2023  4      81.46  
+SBI Bluechip Fund - Direct Plan - Growth               2023  5      88.38  
+SBI Bluechip Fund - Direct Plan - Growth               2023  6      91.46  
+SBI Bluechip Fund - Direct Plan - Growth               2023  7      90.26  
+SBI Bluechip Fund - Direct Plan - Growth               2023  8      88.87  
+SBI Bluechip Fund - Direct Plan - Growth               2023  9      86.31  
+SBI Bluechip Fund - Direct Plan - Growth               2023  10     86.88  
+SBI Bluechip Fund - Direct Plan - Growth               2023  11     92.05  
+SBI Bluechip Fund - Direct Plan - Growth               2023  12     98.83  
+SBI Bluechip Fund - Direct Plan - Growth               2024  1      101.82 
+SBI Bluechip Fund - Direct Plan - Growth               2024  2      106.26 
+SBI Bluechip Fund - Direct Plan - Growth               2024  3      110.76 
+SBI Bluechip Fund - Direct Plan - Growth               2024  4      113.54 
+SBI Bluechip Fund - Direct Plan - Growth               2024  5      120.5  
+SBI Bluechip Fund - Direct Plan - Growth               2024  6      116.14 
+SBI Bluechip Fund - Direct Plan - Growth               2024  7      113.16 
+SBI Bluechip Fund - Direct Plan - Growth               2024  8      111.13 
+SBI Bluechip Fund - Direct Plan - Growth               2024  9      112.78 
+SBI Bluechip Fund - Direct Plan - Growth               2024  10     115.35 
+SBI Bluechip Fund - Direct Plan - Growth               2024  11     116.57 
+SBI Bluechip Fund - Direct Plan - Growth               2024  12     117.11 
+SBI Bluechip Fund - Direct Plan - Growth               2025  1      119.39 
+SBI Bluechip Fund - Direct Plan - Growth               2025  2      124.46 
+SBI Bluechip Fund - Direct Plan - Growth               2025  3      128.24 
+SBI Bluechip Fund - Direct Plan - Growth               2025  4      129.35 
+SBI Bluechip Fund - Direct Plan - Growth               2025  5      125.71 
+SBI Bluechip Fund - Direct Plan - Growth               2025  6      126.52 
+SBI Bluechip Fund - Direct Plan - Growth               2025  7      128.27 
+SBI Bluechip Fund - Direct Plan - Growth               2025  8      126.33 
+SBI Bluechip Fund - Direct Plan - Growth               2025  9      125.87 
+SBI Bluechip Fund - Direct Plan - Growth               2025  10     129.06 
+SBI Bluechip Fund - Direct Plan - Growth               2025  11     128.19 
+SBI Bluechip Fund - Direct Plan - Growth               2025  12     130.78 
+SBI Bluechip Fund - Direct Plan - Growth               2026  1      132.54 
+SBI Bluechip Fund - Direct Plan - Growth               2026  2      135.66 
+SBI Bluechip Fund - Direct Plan - Growth               2026  3      136.68 
+SBI Bluechip Fund - Direct Plan - Growth               2026  4      135.54 
+SBI Bluechip Fund - Direct Plan - Growth               2026  5      134.73 
+SBI Small Cap Fund - Regular Plan - Growth             2022  1      98.72  
+SBI Small Cap Fund - Regular Plan - Growth             2022  2      109.43 
+SBI Small Cap Fund - Regular Plan - Growth             2022  3      111.26 
+SBI Small Cap Fund - Regular Plan - Growth             2022  4      107.0  
+SBI Small Cap Fund - Regular Plan - Growth             2022  5      98.35  
+SBI Small Cap Fund - Regular Plan - Growth             2022  6      100.68 
+SBI Small Cap Fund - Regular Plan - Growth             2022  7      104.81 
+SBI Small Cap Fund - Regular Plan - Growth             2022  8      106.39 
+SBI Small Cap Fund - Regular Plan - Growth             2022  9      116.61 
+SBI Small Cap Fund - Regular Plan - Growth             2022  10     120.33 
+SBI Small Cap Fund - Regular Plan - Growth             2022  11     127.23 
+SBI Small Cap Fund - Regular Plan - Growth             2022  12     130.41 
+SBI Small Cap Fund - Regular Plan - Growth             2023  1      128.37 
+SBI Small Cap Fund - Regular Plan - Growth             2023  2      138.83 
+SBI Small Cap Fund - Regular Plan - Growth             2023  3      132.33 
+SBI Small Cap Fund - Regular Plan - Growth             2023  4      151.31 
+SBI Small Cap Fund - Regular Plan - Growth             2023  5      154.08 
+SBI Small Cap Fund - Regular Plan - Growth             2023  6      149.23 
+SBI Small Cap Fund - Regular Plan - Growth             2023  7      160.28 
+SBI Small Cap Fund - Regular Plan - Growth             2023  8      184.92 
+SBI Small Cap Fund - Regular Plan - Growth             2023  9      212.89 
+SBI Small Cap Fund - Regular Plan - Growth             2023  10     215.87 
+SBI Small Cap Fund - Regular Plan - Growth             2023  11     198.29 
+SBI Small Cap Fund - Regular Plan - Growth             2023  12     191.96 
+SBI Small Cap Fund - Regular Plan - Growth             2024  1      205.96 
+SBI Small Cap Fund - Regular Plan - Growth             2024  2      210.43 
+SBI Small Cap Fund - Regular Plan - Growth             2024  3      199.99 
+SBI Small Cap Fund - Regular Plan - Growth             2024  4      181.9  
+SBI Small Cap Fund - Regular Plan - Growth             2024  5      192.89 
+SBI Small Cap Fund - Regular Plan - Growth             2024  6      211.76 
+SBI Small Cap Fund - Regular Plan - Growth             2024  7      209.83 
+SBI Small Cap Fund - Regular Plan - Growth             2024  8      214.59 
+SBI Small Cap Fund - Regular Plan - Growth             2024  9      214.97 
+SBI Small Cap Fund - Regular Plan - Growth             2024  10     195.1  
+SBI Small Cap Fund - Regular Plan - Growth             2024  11     186.6  
+SBI Small Cap Fund - Regular Plan - Growth             2024  12     189.21 
+SBI Small Cap Fund - Regular Plan - Growth             2025  1      199.22 
+SBI Small Cap Fund - Regular Plan - Growth             2025  2      203.69 
+SBI Small Cap Fund - Regular Plan - Growth             2025  3      204.06 
+SBI Small Cap Fund - Regular Plan - Growth             2025  4      185.96 
+SBI Small Cap Fund - Regular Plan - Growth             2025  5      167.12 
+SBI Small Cap Fund - Regular Plan - Growth             2025  6      173.18 
+SBI Small Cap Fund - Regular Plan - Growth             2025  7      188.76 
+SBI Small Cap Fund - Regular Plan - Growth             2025  8      196.98 
+SBI Small Cap Fund - Regular Plan - Growth             2025  9      215.64 
+SBI Small Cap Fund - Regular Plan - Growth             2025  10     224.54 
+SBI Small Cap Fund - Regular Plan - Growth             2025  11     230.95 
+SBI Small Cap Fund - Regular Plan - Growth             2025  12     248.73 
+SBI Small Cap Fund - Regular Plan - Growth             2026  1      260.86 
+SBI Small Cap Fund - Regular Plan - Growth             2026  2      244.39 
+SBI Small Cap Fund - Regular Plan - Growth             2026  3      263.03 
+SBI Small Cap Fund - Regular Plan - Growth             2026  4      278.1  
+SBI Small Cap Fund - Regular Plan - Growth             2026  5      310.18 
+SBI Small Cap Fund - Direct Plan - Growth              2022  1      95.87  
+SBI Small Cap Fund - Direct Plan - Growth              2022  2      92.41  
+SBI Small Cap Fund - Direct Plan - Growth              2022  3      92.02  
+SBI Small Cap Fund - Direct Plan - Growth              2022  4      91.27  
+SBI Small Cap Fund - Direct Plan - Growth              2022  5      100.46 
+SBI Small Cap Fund - Direct Plan - Growth              2022  6      103.79 
+SBI Small Cap Fund - Direct Plan - Growth              2022  7      110.01 
+SBI Small Cap Fund - Direct Plan - Growth              2022  8      117.29 
+SBI Small Cap Fund - Direct Plan - Growth              2022  9      116.51 
+SBI Small Cap Fund - Direct Plan - Growth              2022  10     115.7  
+SBI Small Cap Fund - Direct Plan - Growth              2022  11     124.83 
+SBI Small Cap Fund - Direct Plan - Growth              2022  12     146.16 
+SBI Small Cap Fund - Direct Plan - Growth              2023  1      155.04 
+SBI Small Cap Fund - Direct Plan - Growth              2023  2      145.98 
+SBI Small Cap Fund - Direct Plan - Growth              2023  3      143.62 
+SBI Small Cap Fund - Direct Plan - Growth              2023  4      129.99 
+SBI Small Cap Fund - Direct Plan - Growth              2023  5      118.2  
+SBI Small Cap Fund - Direct Plan - Growth              2023  6      107.89 
+SBI Small Cap Fund - Direct Plan - Growth              2023  7      107.57 
+SBI Small Cap Fund - Direct Plan - Growth              2023  8      102.96 
+SBI Small Cap Fund - Direct Plan - Growth              2023  9      99.26  
+SBI Small Cap Fund - Direct Plan - Growth              2023  10     103.84 
+SBI Small Cap Fund - Direct Plan - Growth              2023  11     109.69 
+SBI Small Cap Fund - Direct Plan - Growth              2023  12     113.94 
+SBI Small Cap Fund - Direct Plan - Growth              2024  1      127.22 
+SBI Small Cap Fund - Direct Plan - Growth              2024  2      119.29 
+SBI Small Cap Fund - Direct Plan - Growth              2024  3      110.47 
+SBI Small Cap Fund - Direct Plan - Growth              2024  4      108.81 
+SBI Small Cap Fund - Direct Plan - Growth              2024  5      115.16 
+SBI Small Cap Fund - Direct Plan - Growth              2024  6      113.12 
+SBI Small Cap Fund - Direct Plan - Growth              2024  7      118.05 
+SBI Small Cap Fund - Direct Plan - Growth              2024  8      123.38 
+SBI Small Cap Fund - Direct Plan - Growth              2024  9      126.99 
+SBI Small Cap Fund - Direct Plan - Growth              2024  10     123.57 
+SBI Small Cap Fund - Direct Plan - Growth              2024  11     115.32 
+SBI Small Cap Fund - Direct Plan - Growth              2024  12     101.1  
+SBI Small Cap Fund - Direct Plan - Growth              2025  1      103.43 
+SBI Small Cap Fund - Direct Plan - Growth              2025  2      108.65 
+SBI Small Cap Fund - Direct Plan - Growth              2025  3      102.9  
+SBI Small Cap Fund - Direct Plan - Growth              2025  4      94.76  
+SBI Small Cap Fund - Direct Plan - Growth              2025  5      94.53  
+SBI Small Cap Fund - Direct Plan - Growth              2025  6      93.1   
+SBI Small Cap Fund - Direct Plan - Growth              2025  7      92.82  
+SBI Small Cap Fund - Direct Plan - Growth              2025  8      91.01  
+SBI Small Cap Fund - Direct Plan - Growth              2025  9      90.86  
+SBI Small Cap Fund - Direct Plan - Growth              2025  10     81.76  
+SBI Small Cap Fund - Direct Plan - Growth              2025  11     83.9   
+SBI Small Cap Fund - Direct Plan - Growth              2025  12     93.2   
+SBI Small Cap Fund - Direct Plan - Growth              2026  1      89.43  
+SBI Small Cap Fund - Direct Plan - Growth              2026  2      89.97  
+SBI Small Cap Fund - Direct Plan - Growth              2026  3      95.37  
+SBI Small Cap Fund - Direct Plan - Growth              2026  4      98.45  
+SBI Small Cap Fund - Direct Plan - Growth              2026  5      101.91 
+ICICI Pru Bluechip Fund - Regular - Growth             2022  1      58.69  
+ICICI Pru Bluechip Fund - Regular - Growth             2022  2      58.89  
+ICICI Pru Bluechip Fund - Regular - Growth             2022  3      63.11  
+ICICI Pru Bluechip Fund - Regular - Growth             2022  4      64.55  
+ICICI Pru Bluechip Fund - Regular - Growth             2022  5      65.98  
+ICICI Pru Bluechip Fund - Regular - Growth             2022  6      66.02  
+ICICI Pru Bluechip Fund - Regular - Growth             2022  7      72.15  
+ICICI Pru Bluechip Fund - Regular - Growth             2022  8      75.83  
+ICICI Pru Bluechip Fund - Regular - Growth             2022  9      73.15  
+ICICI Pru Bluechip Fund - Regular - Growth             2022  10     74.35  
+ICICI Pru Bluechip Fund - Regular - Growth             2022  11     77.2   
+ICICI Pru Bluechip Fund - Regular - Growth             2022  12     78.96  
+ICICI Pru Bluechip Fund - Regular - Growth             2023  1      79.52  
+ICICI Pru Bluechip Fund - Regular - Growth             2023  2      77.69  
+ICICI Pru Bluechip Fund - Regular - Growth             2023  3      78.43  
+ICICI Pru Bluechip Fund - Regular - Growth             2023  4      80.48  
+ICICI Pru Bluechip Fund - Regular - Growth             2023  5      79.75  
+ICICI Pru Bluechip Fund - Regular - Growth             2023  6      78.69  
+ICICI Pru Bluechip Fund - Regular - Growth             2023  7      77.06  
+ICICI Pru Bluechip Fund - Regular - Growth             2023  8      75.96  
+ICICI Pru Bluechip Fund - Regular - Growth             2023  9      80.47  
+ICICI Pru Bluechip Fund - Regular - Growth             2023  10     77.1   
+ICICI Pru Bluechip Fund - Regular - Growth             2023  11     74.16  
+ICICI Pru Bluechip Fund - Regular - Growth             2023  12     74.02  
+ICICI Pru Bluechip Fund - Regular - Growth             2024  1      76.7   
+ICICI Pru Bluechip Fund - Regular - Growth             2024  2      80.84  
+ICICI Pru Bluechip Fund - Regular - Growth             2024  3      84.17  
+ICICI Pru Bluechip Fund - Regular - Growth             2024  4      87.88  
+ICICI Pru Bluechip Fund - Regular - Growth             2024  5      90.79  
+ICICI Pru Bluechip Fund - Regular - Growth             2024  6      94.47  
+ICICI Pru Bluechip Fund - Regular - Growth             2024  7      95.15  
+ICICI Pru Bluechip Fund - Regular - Growth             2024  8      92.86  
+ICICI Pru Bluechip Fund - Regular - Growth             2024  9      96.27  
+ICICI Pru Bluechip Fund - Regular - Growth             2024  10     99.09  
+ICICI Pru Bluechip Fund - Regular - Growth             2024  11     105.33 
+ICICI Pru Bluechip Fund - Regular - Growth             2024  12     104.43 
+ICICI Pru Bluechip Fund - Regular - Growth             2025  1      106.05 
+ICICI Pru Bluechip Fund - Regular - Growth             2025  2      113.18 
+ICICI Pru Bluechip Fund - Regular - Growth             2025  3      111.61 
+ICICI Pru Bluechip Fund - Regular - Growth             2025  4      108.57 
+ICICI Pru Bluechip Fund - Regular - Growth             2025  5      110.34 
+ICICI Pru Bluechip Fund - Regular - Growth             2025  6      112.66 
+ICICI Pru Bluechip Fund - Regular - Growth             2025  7      111.97 
+ICICI Pru Bluechip Fund - Regular - Growth             2025  8      110.88 
+ICICI Pru Bluechip Fund - Regular - Growth             2025  9      111.0  
+ICICI Pru Bluechip Fund - Regular - Growth             2025  10     113.75 
+ICICI Pru Bluechip Fund - Regular - Growth             2025  11     112.41 
+ICICI Pru Bluechip Fund - Regular - Growth             2025  12     113.79 
+ICICI Pru Bluechip Fund - Regular - Growth             2026  1      109.12 
+ICICI Pru Bluechip Fund - Regular - Growth             2026  2      102.84 
+ICICI Pru Bluechip Fund - Regular - Growth             2026  3      106.17 
+ICICI Pru Bluechip Fund - Regular - Growth             2026  4      112.7  
+ICICI Pru Bluechip Fund - Regular - Growth             2026  5      115.08 
+ICICI Pru Bluechip Fund - Direct - Growth              2022  1      61.88  
+ICICI Pru Bluechip Fund - Direct - Growth              2022  2      61.76  
+ICICI Pru Bluechip Fund - Direct - Growth              2022  3      62.23  
+ICICI Pru Bluechip Fund - Direct - Growth              2022  4      63.9   
+ICICI Pru Bluechip Fund - Direct - Growth              2022  5      65.77  
+ICICI Pru Bluechip Fund - Direct - Growth              2022  6      67.98  
+ICICI Pru Bluechip Fund - Direct - Growth              2022  7      69.38  
+ICICI Pru Bluechip Fund - Direct - Growth              2022  8      70.51  
+ICICI Pru Bluechip Fund - Direct - Growth              2022  9      71.65  
+ICICI Pru Bluechip Fund - Direct - Growth              2022  10     71.39  
+ICICI Pru Bluechip Fund - Direct - Growth              2022  11     69.78  
+ICICI Pru Bluechip Fund - Direct - Growth              2022  12     67.84  
+ICICI Pru Bluechip Fund - Direct - Growth              2023  1      67.38  
+ICICI Pru Bluechip Fund - Direct - Growth              2023  2      66.33  
+ICICI Pru Bluechip Fund - Direct - Growth              2023  3      68.91  
+ICICI Pru Bluechip Fund - Direct - Growth              2023  4      69.15  
+ICICI Pru Bluechip Fund - Direct - Growth              2023  5      66.18  
+ICICI Pru Bluechip Fund - Direct - Growth              2023  6      67.77  
+ICICI Pru Bluechip Fund - Direct - Growth              2023  7      73.96  
+ICICI Pru Bluechip Fund - Direct - Growth              2023  8      81.75  
+ICICI Pru Bluechip Fund - Direct - Growth              2023  9      86.11  
+ICICI Pru Bluechip Fund - Direct - Growth              2023  10     85.51  
+ICICI Pru Bluechip Fund - Direct - Growth              2023  11     86.22  
+ICICI Pru Bluechip Fund - Direct - Growth              2023  12     87.92  
+ICICI Pru Bluechip Fund - Direct - Growth              2024  1      91.55  
+ICICI Pru Bluechip Fund - Direct - Growth              2024  2      93.81  
+ICICI Pru Bluechip Fund - Direct - Growth              2024  3      100.87 
+ICICI Pru Bluechip Fund - Direct - Growth              2024  4      103.11 
+ICICI Pru Bluechip Fund - Direct - Growth              2024  5      106.42 
+ICICI Pru Bluechip Fund - Direct - Growth              2024  6      108.95 
+ICICI Pru Bluechip Fund - Direct - Growth              2024  7      111.21 
+ICICI Pru Bluechip Fund - Direct - Growth              2024  8      114.57 
+ICICI Pru Bluechip Fund - Direct - Growth              2024  9      111.33 
+ICICI Pru Bluechip Fund - Direct - Growth              2024  10     109.03 
+ICICI Pru Bluechip Fund - Direct - Growth              2024  11     112.25 
+ICICI Pru Bluechip Fund - Direct - Growth              2024  12     110.65 
+ICICI Pru Bluechip Fund - Direct - Growth              2025  1      112.89 
+ICICI Pru Bluechip Fund - Direct - Growth              2025  2      116.02 
+ICICI Pru Bluechip Fund - Direct - Growth              2025  3      118.21 
+ICICI Pru Bluechip Fund - Direct - Growth              2025  4      123.35 
+ICICI Pru Bluechip Fund - Direct - Growth              2025  5      128.83 
+ICICI Pru Bluechip Fund - Direct - Growth              2025  6      134.12 
+ICICI Pru Bluechip Fund - Direct - Growth              2025  7      128.1  
+ICICI Pru Bluechip Fund - Direct - Growth              2025  8      125.18 
+ICICI Pru Bluechip Fund - Direct - Growth              2025  9      132.06 
+ICICI Pru Bluechip Fund - Direct - Growth              2025  10     129.61 
+ICICI Pru Bluechip Fund - Direct - Growth              2025  11     133.61 
+ICICI Pru Bluechip Fund - Direct - Growth              2025  12     150.53 
+ICICI Pru Bluechip Fund - Direct - Growth              2026  1      156.89 
+ICICI Pru Bluechip Fund - Direct - Growth              2026  2      155.32 
+ICICI Pru Bluechip Fund - Direct - Growth              2026  3      158.81 
+ICICI Pru Bluechip Fund - Direct - Growth              2026  4      156.25 
+ICICI Pru Bluechip Fund - Direct - Growth              2026  5      151.93 
+ICICI Pru Midcap Fund - Regular - Growth               2022  1      139.65 
+ICICI Pru Midcap Fund - Regular - Growth               2022  2      154.51 
+ICICI Pru Midcap Fund - Regular - Growth               2022  3      170.95 
+ICICI Pru Midcap Fund - Regular - Growth               2022  4      184.3  
+ICICI Pru Midcap Fund - Regular - Growth               2022  5      187.1  
+ICICI Pru Midcap Fund - Regular - Growth               2022  6      180.05 
+ICICI Pru Midcap Fund - Regular - Growth               2022  7      176.12 
+ICICI Pru Midcap Fund - Regular - Growth               2022  8      193.3  
+ICICI Pru Midcap Fund - Regular - Growth               2022  9      199.31 
+ICICI Pru Midcap Fund - Regular - Growth               2022  10     201.93 
+ICICI Pru Midcap Fund - Regular - Growth               2022  11     207.36 
+ICICI Pru Midcap Fund - Regular - Growth               2022  12     208.53 
+ICICI Pru Midcap Fund - Regular - Growth               2023  1      205.99 
+ICICI Pru Midcap Fund - Regular - Growth               2023  2      203.88 
+ICICI Pru Midcap Fund - Regular - Growth               2023  3      200.66 
+ICICI Pru Midcap Fund - Regular - Growth               2023  4      195.11 
+ICICI Pru Midcap Fund - Regular - Growth               2023  5      198.21 
+ICICI Pru Midcap Fund - Regular - Growth               2023  6      215.36 
+ICICI Pru Midcap Fund - Regular - Growth               2023  7      211.72 
+ICICI Pru Midcap Fund - Regular - Growth               2023  8      227.21 
+ICICI Pru Midcap Fund - Regular - Growth               2023  9      247.07 
+ICICI Pru Midcap Fund - Regular - Growth               2023  10     276.2  
+ICICI Pru Midcap Fund - Regular - Growth               2023  11     276.97 
+ICICI Pru Midcap Fund - Regular - Growth               2023  12     277.47 
+ICICI Pru Midcap Fund - Regular - Growth               2024  1      270.64 
+ICICI Pru Midcap Fund - Regular - Growth               2024  2      274.01 
+ICICI Pru Midcap Fund - Regular - Growth               2024  3      282.82 
+ICICI Pru Midcap Fund - Regular - Growth               2024  4      303.8  
+ICICI Pru Midcap Fund - Regular - Growth               2024  5      296.56 
+ICICI Pru Midcap Fund - Regular - Growth               2024  6      299.52 
+ICICI Pru Midcap Fund - Regular - Growth               2024  7      308.16 
+ICICI Pru Midcap Fund - Regular - Growth               2024  8      298.18 
+ICICI Pru Midcap Fund - Regular - Growth               2024  9      302.33 
+ICICI Pru Midcap Fund - Regular - Growth               2024  10     325.72 
+ICICI Pru Midcap Fund - Regular - Growth               2024  11     332.66 
+ICICI Pru Midcap Fund - Regular - Growth               2024  12     318.77 
+ICICI Pru Midcap Fund - Regular - Growth               2025  1      291.23 
+ICICI Pru Midcap Fund - Regular - Growth               2025  2      313.4  
+ICICI Pru Midcap Fund - Regular - Growth               2025  3      339.66 
+ICICI Pru Midcap Fund - Regular - Growth               2025  4      345.02 
+ICICI Pru Midcap Fund - Regular - Growth               2025  5      357.4  
+ICICI Pru Midcap Fund - Regular - Growth               2025  6      363.85 
+ICICI Pru Midcap Fund - Regular - Growth               2025  7      375.55 
+ICICI Pru Midcap Fund - Regular - Growth               2025  8      376.53 
+ICICI Pru Midcap Fund - Regular - Growth               2025  9      375.78 
+ICICI Pru Midcap Fund - Regular - Growth               2025  10     385.56 
+ICICI Pru Midcap Fund - Regular - Growth               2025  11     373.49 
+ICICI Pru Midcap Fund - Regular - Growth               2025  12     390.35 
+ICICI Pru Midcap Fund - Regular - Growth               2026  1      406.5  
+ICICI Pru Midcap Fund - Regular - Growth               2026  2      433.35 
+ICICI Pru Midcap Fund - Regular - Growth               2026  3      447.73 
+ICICI Pru Midcap Fund - Regular - Growth               2026  4      453.48 
+ICICI Pru Midcap Fund - Regular - Growth               2026  5      468.55 
+ICICI Pru Value Discovery Fund - Regular - Growth      2022  1      205.11 
+ICICI Pru Value Discovery Fund - Regular - Growth      2022  2      215.03 
+ICICI Pru Value Discovery Fund - Regular - Growth      2022  3      225.5  
+ICICI Pru Value Discovery Fund - Regular - Growth      2022  4      233.21 
+ICICI Pru Value Discovery Fund - Regular - Growth      2022  5      226.82 
+ICICI Pru Value Discovery Fund - Regular - Growth      2022  6      226.55 
+ICICI Pru Value Discovery Fund - Regular - Growth      2022  7      218.62 
+ICICI Pru Value Discovery Fund - Regular - Growth      2022  8      222.18 
+ICICI Pru Value Discovery Fund - Regular - Growth      2022  9      224.03 
+ICICI Pru Value Discovery Fund - Regular - Growth      2022  10     219.66 
+ICICI Pru Value Discovery Fund - Regular - Growth      2022  11     215.01 
+ICICI Pru Value Discovery Fund - Regular - Growth      2022  12     219.9  
+ICICI Pru Value Discovery Fund - Regular - Growth      2023  1      242.4  
+ICICI Pru Value Discovery Fund - Regular - Growth      2023  2      256.65 
+ICICI Pru Value Discovery Fund - Regular - Growth      2023  3      267.47 
+ICICI Pru Value Discovery Fund - Regular - Growth      2023  4      265.05 
+ICICI Pru Value Discovery Fund - Regular - Growth      2023  5      252.89 
+ICICI Pru Value Discovery Fund - Regular - Growth      2023  6      248.02 
+ICICI Pru Value Discovery Fund - Regular - Growth      2023  7      239.91 
+ICICI Pru Value Discovery Fund - Regular - Growth      2023  8      227.56 
+ICICI Pru Value Discovery Fund - Regular - Growth      2023  9      230.96 
+ICICI Pru Value Discovery Fund - Regular - Growth      2023  10     239.28 
+ICICI Pru Value Discovery Fund - Regular - Growth      2023  11     244.97 
+ICICI Pru Value Discovery Fund - Regular - Growth      2023  12     264.17 
+ICICI Pru Value Discovery Fund - Regular - Growth      2024  1      272.15 
+ICICI Pru Value Discovery Fund - Regular - Growth      2024  2      281.86 
+ICICI Pru Value Discovery Fund - Regular - Growth      2024  3      296.19 
+ICICI Pru Value Discovery Fund - Regular - Growth      2024  4      289.25 
+ICICI Pru Value Discovery Fund - Regular - Growth      2024  5      263.33 
+ICICI Pru Value Discovery Fund - Regular - Growth      2024  6      258.22 
+ICICI Pru Value Discovery Fund - Regular - Growth      2024  7      264.09 
+ICICI Pru Value Discovery Fund - Regular - Growth      2024  8      275.75 
+ICICI Pru Value Discovery Fund - Regular - Growth      2024  9      270.99 
+ICICI Pru Value Discovery Fund - Regular - Growth      2024  10     270.04 
+ICICI Pru Value Discovery Fund - Regular - Growth      2024  11     270.92 
+ICICI Pru Value Discovery Fund - Regular - Growth      2024  12     266.24 
+ICICI Pru Value Discovery Fund - Regular - Growth      2025  1      261.45 
+ICICI Pru Value Discovery Fund - Regular - Growth      2025  2      276.55 
+ICICI Pru Value Discovery Fund - Regular - Growth      2025  3      275.27 
+ICICI Pru Value Discovery Fund - Regular - Growth      2025  4      265.29 
+ICICI Pru Value Discovery Fund - Regular - Growth      2025  5      275.3  
+ICICI Pru Value Discovery Fund - Regular - Growth      2025  6      302.49 
+ICICI Pru Value Discovery Fund - Regular - Growth      2025  7      317.24 
+ICICI Pru Value Discovery Fund - Regular - Growth      2025  8      329.26 
+ICICI Pru Value Discovery Fund - Regular - Growth      2025  9      330.63 
+ICICI Pru Value Discovery Fund - Regular - Growth      2025  10     330.35 
+ICICI Pru Value Discovery Fund - Regular - Growth      2025  11     346.44 
+ICICI Pru Value Discovery Fund - Regular - Growth      2025  12     362.39 
+ICICI Pru Value Discovery Fund - Regular - Growth      2026  1      370.93 
+ICICI Pru Value Discovery Fund - Regular - Growth      2026  2      391.98 
+ICICI Pru Value Discovery Fund - Regular - Growth      2026  3      403.57 
+ICICI Pru Value Discovery Fund - Regular - Growth      2026  4      399.05 
+ICICI Pru Value Discovery Fund - Regular - Growth      2026  5      396.72 
+ICICI Pru Liquid Fund - Regular - Growth               2022  1      287.03 
+ICICI Pru Liquid Fund - Regular - Growth               2022  2      288.93 
+ICICI Pru Liquid Fund - Regular - Growth               2022  3      290.46 
+ICICI Pru Liquid Fund - Regular - Growth               2022  4      291.72 
+ICICI Pru Liquid Fund - Regular - Growth               2022  5      293.29 
+ICICI Pru Liquid Fund - Regular - Growth               2022  6      295.53 
+ICICI Pru Liquid Fund - Regular - Growth               2022  7      297.4  
+ICICI Pru Liquid Fund - Regular - Growth               2022  8      299.03 
+ICICI Pru Liquid Fund - Regular - Growth               2022  9      300.68 
+ICICI Pru Liquid Fund - Regular - Growth               2022  10     302.01 
+ICICI Pru Liquid Fund - Regular - Growth               2022  11     303.57 
+ICICI Pru Liquid Fund - Regular - Growth               2022  12     305.04 
+ICICI Pru Liquid Fund - Regular - Growth               2023  1      306.16 
+ICICI Pru Liquid Fund - Regular - Growth               2023  2      307.51 
+ICICI Pru Liquid Fund - Regular - Growth               2023  3      309.66 
+ICICI Pru Liquid Fund - Regular - Growth               2023  4      311.01 
+ICICI Pru Liquid Fund - Regular - Growth               2023  5      312.82 
+ICICI Pru Liquid Fund - Regular - Growth               2023  6      315.11 
+ICICI Pru Liquid Fund - Regular - Growth               2023  7      317.37 
+ICICI Pru Liquid Fund - Regular - Growth               2023  8      319.35 
+ICICI Pru Liquid Fund - Regular - Growth               2023  9      321.06 
+ICICI Pru Liquid Fund - Regular - Growth               2023  10     322.78 
+ICICI Pru Liquid Fund - Regular - Growth               2023  11     324.93 
+ICICI Pru Liquid Fund - Regular - Growth               2023  12     326.57 
+ICICI Pru Liquid Fund - Regular - Growth               2024  1      328.6  
+ICICI Pru Liquid Fund - Regular - Growth               2024  2      331.02 
+ICICI Pru Liquid Fund - Regular - Growth               2024  3      332.73 
+ICICI Pru Liquid Fund - Regular - Growth               2024  4      334.53 
+ICICI Pru Liquid Fund - Regular - Growth               2024  5      336.64 
+ICICI Pru Liquid Fund - Regular - Growth               2024  6      338.05 
+ICICI Pru Liquid Fund - Regular - Growth               2024  7      340.36 
+ICICI Pru Liquid Fund - Regular - Growth               2024  8      342.07 
+ICICI Pru Liquid Fund - Regular - Growth               2024  9      344.4  
+ICICI Pru Liquid Fund - Regular - Growth               2024  10     346.34 
+ICICI Pru Liquid Fund - Regular - Growth               2024  11     348.47 
+ICICI Pru Liquid Fund - Regular - Growth               2024  12     350.67 
+ICICI Pru Liquid Fund - Regular - Growth               2025  1      352.54 
+ICICI Pru Liquid Fund - Regular - Growth               2025  2      355.19 
+ICICI Pru Liquid Fund - Regular - Growth               2025  3      357.29 
+ICICI Pru Liquid Fund - Regular - Growth               2025  4      359.47 
+ICICI Pru Liquid Fund - Regular - Growth               2025  5      361.06 
+ICICI Pru Liquid Fund - Regular - Growth               2025  6      363.18 
+ICICI Pru Liquid Fund - Regular - Growth               2025  7      365.49 
+ICICI Pru Liquid Fund - Regular - Growth               2025  8      367.37 
+ICICI Pru Liquid Fund - Regular - Growth               2025  9      369.57 
+ICICI Pru Liquid Fund - Regular - Growth               2025  10     371.75 
+ICICI Pru Liquid Fund - Regular - Growth               2025  11     373.23 
+ICICI Pru Liquid Fund - Regular - Growth               2025  12     374.87 
+ICICI Pru Liquid Fund - Regular - Growth               2026  1      377.95 
+ICICI Pru Liquid Fund - Regular - Growth               2026  2      379.98 
+ICICI Pru Liquid Fund - Regular - Growth               2026  3      381.91 
+ICICI Pru Liquid Fund - Regular - Growth               2026  4      384.7  
+ICICI Pru Liquid Fund - Regular - Growth               2026  5      387.51 
+Kotak Bluechip Fund - Regular - Growth                 2022  1      275.85 
+Kotak Bluechip Fund - Regular - Growth                 2022  2      268.92 
+Kotak Bluechip Fund - Regular - Growth                 2022  3      269.51 
+Kotak Bluechip Fund - Regular - Growth                 2022  4      259.56 
+Kotak Bluechip Fund - Regular - Growth                 2022  5      257.74 
+Kotak Bluechip Fund - Regular - Growth                 2022  6      258.07 
+Kotak Bluechip Fund - Regular - Growth                 2022  7      251.69 
+Kotak Bluechip Fund - Regular - Growth                 2022  8      255.01 
+Kotak Bluechip Fund - Regular - Growth                 2022  9      264.3  
+Kotak Bluechip Fund - Regular - Growth                 2022  10     267.29 
+Kotak Bluechip Fund - Regular - Growth                 2022  11     272.97 
+Kotak Bluechip Fund - Regular - Growth                 2022  12     271.78 
+Kotak Bluechip Fund - Regular - Growth                 2023  1      276.92 
+Kotak Bluechip Fund - Regular - Growth                 2023  2      281.13 
+Kotak Bluechip Fund - Regular - Growth                 2023  3      286.06 
+Kotak Bluechip Fund - Regular - Growth                 2023  4      289.36 
+Kotak Bluechip Fund - Regular - Growth                 2023  5      295.92 
+Kotak Bluechip Fund - Regular - Growth                 2023  6      304.44 
+Kotak Bluechip Fund - Regular - Growth                 2023  7      306.68 
+Kotak Bluechip Fund - Regular - Growth                 2023  8      311.44 
+Kotak Bluechip Fund - Regular - Growth                 2023  9      340.73 
+Kotak Bluechip Fund - Regular - Growth                 2023  10     364.94 
+Kotak Bluechip Fund - Regular - Growth                 2023  11     395.63 
+Kotak Bluechip Fund - Regular - Growth                 2023  12     408.87 
+Kotak Bluechip Fund - Regular - Growth                 2024  1      422.95 
+Kotak Bluechip Fund - Regular - Growth                 2024  2      398.23 
+Kotak Bluechip Fund - Regular - Growth                 2024  3      378.6  
+Kotak Bluechip Fund - Regular - Growth                 2024  4      385.24 
+Kotak Bluechip Fund - Regular - Growth                 2024  5      392.45 
+Kotak Bluechip Fund - Regular - Growth                 2024  6      397.15 
+Kotak Bluechip Fund - Regular - Growth                 2024  7      406.5  
+Kotak Bluechip Fund - Regular - Growth                 2024  8      396.76 
+Kotak Bluechip Fund - Regular - Growth                 2024  9      415.16 
+Kotak Bluechip Fund - Regular - Growth                 2024  10     414.46 
+Kotak Bluechip Fund - Regular - Growth                 2024  11     408.35 
+Kotak Bluechip Fund - Regular - Growth                 2024  12     397.17 
+Kotak Bluechip Fund - Regular - Growth                 2025  1      386.76 
+Kotak Bluechip Fund - Regular - Growth                 2025  2      369.66 
+Kotak Bluechip Fund - Regular - Growth                 2025  3      391.19 
+Kotak Bluechip Fund - Regular - Growth                 2025  4      401.4  
+Kotak Bluechip Fund - Regular - Growth                 2025  5      415.2  
+Kotak Bluechip Fund - Regular - Growth                 2025  6      406.4  
+Kotak Bluechip Fund - Regular - Growth                 2025  7      385.73 
+Kotak Bluechip Fund - Regular - Growth                 2025  8      371.18 
+Kotak Bluechip Fund - Regular - Growth                 2025  9      374.38 
+Kotak Bluechip Fund - Regular - Growth                 2025  10     391.36 
+Kotak Bluechip Fund - Regular - Growth                 2025  11     420.81 
+Kotak Bluechip Fund - Regular - Growth                 2025  12     434.94 
+Kotak Bluechip Fund - Regular - Growth                 2026  1      434.12 
+Kotak Bluechip Fund - Regular - Growth                 2026  2      447.12 
+Kotak Bluechip Fund - Regular - Growth                 2026  3      433.69 
+Kotak Bluechip Fund - Regular - Growth                 2026  4      438.75 
+Kotak Bluechip Fund - Regular - Growth                 2026  5      466.88 
+Kotak Emerging Equity Fund - Regular - Growth          2022  1      65.06  
+Kotak Emerging Equity Fund - Regular - Growth          2022  2      69.2   
+Kotak Emerging Equity Fund - Regular - Growth          2022  3      69.28  
+Kotak Emerging Equity Fund - Regular - Growth          2022  4      63.15  
+Kotak Emerging Equity Fund - Regular - Growth          2022  5      60.35  
+Kotak Emerging Equity Fund - Regular - Growth          2022  6      62.54  
+Kotak Emerging Equity Fund - Regular - Growth          2022  7      59.46  
+Kotak Emerging Equity Fund - Regular - Growth          2022  8      60.32  
+Kotak Emerging Equity Fund - Regular - Growth          2022  9      62.26  
+Kotak Emerging Equity Fund - Regular - Growth          2022  10     61.79  
+Kotak Emerging Equity Fund - Regular - Growth          2022  11     60.93  
+Kotak Emerging Equity Fund - Regular - Growth          2022  12     64.22  
+Kotak Emerging Equity Fund - Regular - Growth          2023  1      65.82  
+Kotak Emerging Equity Fund - Regular - Growth          2023  2      63.69  
+Kotak Emerging Equity Fund - Regular - Growth          2023  3      64.01  
+Kotak Emerging Equity Fund - Regular - Growth          2023  4      65.41  
+Kotak Emerging Equity Fund - Regular - Growth          2023  5      65.67  
+Kotak Emerging Equity Fund - Regular - Growth          2023  6      64.28  
+Kotak Emerging Equity Fund - Regular - Growth          2023  7      63.39  
+Kotak Emerging Equity Fund - Regular - Growth          2023  8      69.56  
+Kotak Emerging Equity Fund - Regular - Growth          2023  9      73.79  
+Kotak Emerging Equity Fund - Regular - Growth          2023  10     75.57  
+Kotak Emerging Equity Fund - Regular - Growth          2023  11     76.34  
+Kotak Emerging Equity Fund - Regular - Growth          2023  12     69.16  
+Kotak Emerging Equity Fund - Regular - Growth          2024  1      67.2   
+Kotak Emerging Equity Fund - Regular - Growth          2024  2      65.79  
+Kotak Emerging Equity Fund - Regular - Growth          2024  3      63.47  
+Kotak Emerging Equity Fund - Regular - Growth          2024  4      62.69  
+Kotak Emerging Equity Fund - Regular - Growth          2024  5      63.43  
+Kotak Emerging Equity Fund - Regular - Growth          2024  6      64.71  
+Kotak Emerging Equity Fund - Regular - Growth          2024  7      64.99  
+Kotak Emerging Equity Fund - Regular - Growth          2024  8      62.4   
+Kotak Emerging Equity Fund - Regular - Growth          2024  9      65.5   
+Kotak Emerging Equity Fund - Regular - Growth          2024  10     63.86  
+Kotak Emerging Equity Fund - Regular - Growth          2024  11     67.15  
+Kotak Emerging Equity Fund - Regular - Growth          2024  12     63.88  
+Kotak Emerging Equity Fund - Regular - Growth          2025  1      70.55  
+Kotak Emerging Equity Fund - Regular - Growth          2025  2      68.24  
+Kotak Emerging Equity Fund - Regular - Growth          2025  3      71.51  
+Kotak Emerging Equity Fund - Regular - Growth          2025  4      74.42  
+Kotak Emerging Equity Fund - Regular - Growth          2025  5      70.68  
+Kotak Emerging Equity Fund - Regular - Growth          2025  6      69.07  
+Kotak Emerging Equity Fund - Regular - Growth          2025  7      69.65  
+Kotak Emerging Equity Fund - Regular - Growth          2025  8      73.34  
+Kotak Emerging Equity Fund - Regular - Growth          2025  9      72.81  
+Kotak Emerging Equity Fund - Regular - Growth          2025  10     79.51  
+Kotak Emerging Equity Fund - Regular - Growth          2025  11     77.51  
+Kotak Emerging Equity Fund - Regular - Growth          2025  12     73.61  
+Kotak Emerging Equity Fund - Regular - Growth          2026  1      69.25  
+Kotak Emerging Equity Fund - Regular - Growth          2026  2      67.99  
+Kotak Emerging Equity Fund - Regular - Growth          2026  3      71.71  
+Kotak Emerging Equity Fund - Regular - Growth          2026  4      76.21  
+Kotak Emerging Equity Fund - Regular - Growth          2026  5      79.76  
+Kotak Flexicap Fund - Regular - Growth                 2022  1      49.25  
+Kotak Flexicap Fund - Regular - Growth                 2022  2      48.43  
+Kotak Flexicap Fund - Regular - Growth                 2022  3      49.19  
+Kotak Flexicap Fund - Regular - Growth                 2022  4      45.66  
+Kotak Flexicap Fund - Regular - Growth                 2022  5      46.6   
+Kotak Flexicap Fund - Regular - Growth                 2022  6      48.48  
+Kotak Flexicap Fund - Regular - Growth                 2022  7      48.54  
+Kotak Flexicap Fund - Regular - Growth                 2022  8      48.56  
+Kotak Flexicap Fund - Regular - Growth                 2022  9      50.87  
+Kotak Flexicap Fund - Regular - Growth                 2022  10     54.63  
+Kotak Flexicap Fund - Regular - Growth                 2022  11     56.28  
+Kotak Flexicap Fund - Regular - Growth                 2022  12     57.57  
+Kotak Flexicap Fund - Regular - Growth                 2023  1      60.75  
+Kotak Flexicap Fund - Regular - Growth                 2023  2      67.21  
+Kotak Flexicap Fund - Regular - Growth                 2023  3      71.85  
+Kotak Flexicap Fund - Regular - Growth                 2023  4      72.44  
+Kotak Flexicap Fund - Regular - Growth                 2023  5      74.93  
+Kotak Flexicap Fund - Regular - Growth                 2023  6      78.94  
+Kotak Flexicap Fund - Regular - Growth                 2023  7      81.77  
+Kotak Flexicap Fund - Regular - Growth                 2023  8      79.79  
+Kotak Flexicap Fund - Regular - Growth                 2023  9      81.96  
+Kotak Flexicap Fund - Regular - Growth                 2023  10     83.14  
+Kotak Flexicap Fund - Regular - Growth                 2023  11     85.75  
+Kotak Flexicap Fund - Regular - Growth                 2023  12     87.75  
+Kotak Flexicap Fund - Regular - Growth                 2024  1      85.62  
+Kotak Flexicap Fund - Regular - Growth                 2024  2      85.08  
+Kotak Flexicap Fund - Regular - Growth                 2024  3      87.42  
+Kotak Flexicap Fund - Regular - Growth                 2024  4      93.71  
+Kotak Flexicap Fund - Regular - Growth                 2024  5      92.09  
+Kotak Flexicap Fund - Regular - Growth                 2024  6      97.86  
+Kotak Flexicap Fund - Regular - Growth                 2024  7      96.67  
+Kotak Flexicap Fund - Regular - Growth                 2024  8      94.33  
+Kotak Flexicap Fund - Regular - Growth                 2024  9      95.4   
+Kotak Flexicap Fund - Regular - Growth                 2024  10     111.63 
+Kotak Flexicap Fund - Regular - Growth                 2024  11     130.53 
+Kotak Flexicap Fund - Regular - Growth                 2024  12     131.27 
+Kotak Flexicap Fund - Regular - Growth                 2025  1      131.14 
+Kotak Flexicap Fund - Regular - Growth                 2025  2      134.84 
+Kotak Flexicap Fund - Regular - Growth                 2025  3      127.67 
+Kotak Flexicap Fund - Regular - Growth                 2025  4      125.28 
+Kotak Flexicap Fund - Regular - Growth                 2025  5      127.44 
+Kotak Flexicap Fund - Regular - Growth                 2025  6      126.69 
+Kotak Flexicap Fund - Regular - Growth                 2025  7      127.48 
+Kotak Flexicap Fund - Regular - Growth                 2025  8      132.53 
+Kotak Flexicap Fund - Regular - Growth                 2025  9      132.05 
+Kotak Flexicap Fund - Regular - Growth                 2025  10     136.64 
+Kotak Flexicap Fund - Regular - Growth                 2025  11     148.45 
+Kotak Flexicap Fund - Regular - Growth                 2025  12     163.96 
+Kotak Flexicap Fund - Regular - Growth                 2026  1      164.36 
+Kotak Flexicap Fund - Regular - Growth                 2026  2      166.13 
+Kotak Flexicap Fund - Regular - Growth                 2026  3      162.05 
+Kotak Flexicap Fund - Regular - Growth                 2026  4      176.66 
+Kotak Flexicap Fund - Regular - Growth                 2026  5      171.2  
+Kotak Liquid Fund - Regular - Growth                   2022  1      3192.62
+Kotak Liquid Fund - Regular - Growth                   2022  2      3213.68
+Kotak Liquid Fund - Regular - Growth                   2022  3      3235.82
+Kotak Liquid Fund - Regular - Growth                   2022  4      3260.88
+Kotak Liquid Fund - Regular - Growth                   2022  5      3274.78
+Kotak Liquid Fund - Regular - Growth                   2022  6      3291.44
+Kotak Liquid Fund - Regular - Growth                   2022  7      3312.66
+Kotak Liquid Fund - Regular - Growth                   2022  8      3330.93
+Kotak Liquid Fund - Regular - Growth                   2022  9      3353.38
+Kotak Liquid Fund - Regular - Growth                   2022  10     3374.1 
+Kotak Liquid Fund - Regular - Growth                   2022  11     3390.86
+Kotak Liquid Fund - Regular - Growth                   2022  12     3405.49
+Kotak Liquid Fund - Regular - Growth                   2023  1      3429.09
+Kotak Liquid Fund - Regular - Growth                   2023  2      3446.71
+Kotak Liquid Fund - Regular - Growth                   2023  3      3467.63
+Kotak Liquid Fund - Regular - Growth                   2023  4      3492.38
+Kotak Liquid Fund - Regular - Growth                   2023  5      3512.87
+Kotak Liquid Fund - Regular - Growth                   2023  6      3519.81
+Kotak Liquid Fund - Regular - Growth                   2023  7      3540.24
+Kotak Liquid Fund - Regular - Growth                   2023  8      3565.89
+Kotak Liquid Fund - Regular - Growth                   2023  9      3584.08
+Kotak Liquid Fund - Regular - Growth                   2023  10     3609.19
+Kotak Liquid Fund - Regular - Growth                   2023  11     3633.26
+Kotak Liquid Fund - Regular - Growth                   2023  12     3653.38
+Kotak Liquid Fund - Regular - Growth                   2024  1      3670.92
+Kotak Liquid Fund - Regular - Growth                   2024  2      3690.19
+Kotak Liquid Fund - Regular - Growth                   2024  3      3712.44
+Kotak Liquid Fund - Regular - Growth                   2024  4      3734.46
+Kotak Liquid Fund - Regular - Growth                   2024  5      3739.59
+Kotak Liquid Fund - Regular - Growth                   2024  6      3759.52
+Kotak Liquid Fund - Regular - Growth                   2024  7      3780.5 
+Kotak Liquid Fund - Regular - Growth                   2024  8      3796.95
+Kotak Liquid Fund - Regular - Growth                   2024  9      3810.21
+Kotak Liquid Fund - Regular - Growth                   2024  10     3825.96
+Kotak Liquid Fund - Regular - Growth                   2024  11     3842.61
+Kotak Liquid Fund - Regular - Growth                   2024  12     3865.68
+Kotak Liquid Fund - Regular - Growth                   2025  1      3888.88
+Kotak Liquid Fund - Regular - Growth                   2025  2      3903.29
+Kotak Liquid Fund - Regular - Growth                   2025  3      3928.2 
+Kotak Liquid Fund - Regular - Growth                   2025  4      3950.24
+Kotak Liquid Fund - Regular - Growth                   2025  5      3972.91
+Kotak Liquid Fund - Regular - Growth                   2025  6      3995.09
+Kotak Liquid Fund - Regular - Growth                   2025  7      4014.75
+Kotak Liquid Fund - Regular - Growth                   2025  8      4034.98
+Kotak Liquid Fund - Regular - Growth                   2025  9      4051.78
+Kotak Liquid Fund - Regular - Growth                   2025  10     4077.36
+Kotak Liquid Fund - Regular - Growth                   2025  11     4108.28
+Kotak Liquid Fund - Regular - Growth                   2025  12     4134.47
+Kotak Liquid Fund - Regular - Growth                   2026  1      4155.24
+Kotak Liquid Fund - Regular - Growth                   2026  2      4181.97
+Kotak Liquid Fund - Regular - Growth                   2026  3      4204.94
+Kotak Liquid Fund - Regular - Growth                   2026  4      4227.4 
+Kotak Liquid Fund - Regular - Growth                   2026  5      4255.04
+HDFC Top 100 Fund - Direct Plan - Growth               2022  1      553.28 
+HDFC Top 100 Fund - Direct Plan - Growth               2022  2      544.99 
+HDFC Top 100 Fund - Direct Plan - Growth               2022  3      548.77 
+HDFC Top 100 Fund - Direct Plan - Growth               2022  4      578.65 
+HDFC Top 100 Fund - Direct Plan - Growth               2022  5      597.97 
+HDFC Top 100 Fund - Direct Plan - Growth               2022  6      658.07 
+HDFC Top 100 Fund - Direct Plan - Growth               2022  7      647.0  
+HDFC Top 100 Fund - Direct Plan - Growth               2022  8      647.78 
+HDFC Top 100 Fund - Direct Plan - Growth               2022  9      675.42 
+HDFC Top 100 Fund - Direct Plan - Growth               2022  10     666.69 
+HDFC Top 100 Fund - Direct Plan - Growth               2022  11     662.61 
+HDFC Top 100 Fund - Direct Plan - Growth               2022  12     648.97 
+HDFC Top 100 Fund - Direct Plan - Growth               2023  1      646.24 
+HDFC Top 100 Fund - Direct Plan - Growth               2023  2      657.92 
+HDFC Top 100 Fund - Direct Plan - Growth               2023  3      672.56 
+HDFC Top 100 Fund - Direct Plan - Growth               2023  4      684.54 
+HDFC Top 100 Fund - Direct Plan - Growth               2023  5      694.68 
+HDFC Top 100 Fund - Direct Plan - Growth               2023  6      738.14 
+HDFC Top 100 Fund - Direct Plan - Growth               2023  7      726.19 
+HDFC Top 100 Fund - Direct Plan - Growth               2023  8      705.4  
+HDFC Top 100 Fund - Direct Plan - Growth               2023  9      744.46 
+HDFC Top 100 Fund - Direct Plan - Growth               2023  10     768.18 
+HDFC Top 100 Fund - Direct Plan - Growth               2023  11     804.53 
+HDFC Top 100 Fund - Direct Plan - Growth               2023  12     833.77 
+HDFC Top 100 Fund - Direct Plan - Growth               2024  1      816.38 
+HDFC Top 100 Fund - Direct Plan - Growth               2024  2      828.05 
+HDFC Top 100 Fund - Direct Plan - Growth               2024  3      811.93 
+HDFC Top 100 Fund - Direct Plan - Growth               2024  4      818.52 
+HDFC Top 100 Fund - Direct Plan - Growth               2024  5      816.36 
+HDFC Top 100 Fund - Direct Plan - Growth               2024  6      798.12 
+HDFC Top 100 Fund - Direct Plan - Growth               2024  7      820.69 
+HDFC Top 100 Fund - Direct Plan - Growth               2024  8      791.61 
+HDFC Top 100 Fund - Direct Plan - Growth               2024  9      774.21 
+HDFC Top 100 Fund - Direct Plan - Growth               2024  10     762.77 
+HDFC Top 100 Fund - Direct Plan - Growth               2024  11     764.9  
+HDFC Top 100 Fund - Direct Plan - Growth               2024  12     766.58 
+HDFC Top 100 Fund - Direct Plan - Growth               2025  1      762.77 
+HDFC Top 100 Fund - Direct Plan - Growth               2025  2      785.6  
+HDFC Top 100 Fund - Direct Plan - Growth               2025  3      800.8  
+HDFC Top 100 Fund - Direct Plan - Growth               2025  4      854.81 
+HDFC Top 100 Fund - Direct Plan - Growth               2025  5      917.25 
+HDFC Top 100 Fund - Direct Plan - Growth               2025  6      920.78 
+HDFC Top 100 Fund - Direct Plan - Growth               2025  7      924.75 
+HDFC Top 100 Fund - Direct Plan - Growth               2025  8      951.26 
+HDFC Top 100 Fund - Direct Plan - Growth               2025  9      948.5  
+HDFC Top 100 Fund - Direct Plan - Growth               2025  10     995.33 
+HDFC Top 100 Fund - Direct Plan - Growth               2025  11     967.36 
+HDFC Top 100 Fund - Direct Plan - Growth               2025  12     1007.44
+HDFC Top 100 Fund - Direct Plan - Growth               2026  1      1050.52
+HDFC Top 100 Fund - Direct Plan - Growth               2026  2      1099.52
+HDFC Top 100 Fund - Direct Plan - Growth               2026  3      1158.64
+HDFC Top 100 Fund - Direct Plan - Growth               2026  4      1236.76
+HDFC Top 100 Fund - Direct Plan - Growth               2026  5      1203.62
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2022  1      113.8  
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2022  2      110.18 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2022  3      103.71 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2022  4      103.26 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2022  5      102.33 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2022  6      104.93 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2022  7      106.28 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2022  8      112.77 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2022  9      111.23 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2022  10     115.29 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2022  11     117.16 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2022  12     114.48 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2023  1      115.61 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2023  2      116.65 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2023  3      125.62 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2023  4      132.39 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2023  5      134.41 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2023  6      131.58 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2023  7      130.02 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2023  8      129.25 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2023  9      133.79 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2023  10     143.44 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2023  11     143.24 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2023  12     144.86 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2024  1      141.4  
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2024  2      139.53 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2024  3      134.43 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2024  4      135.72 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2024  5      136.48 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2024  6      131.75 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2024  7      133.13 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2024  8      137.74 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2024  9      145.02 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2024  10     154.21 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2024  11     153.48 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2024  12     156.56 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2025  1      151.24 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2025  2      154.01 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2025  3      165.08 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2025  4      162.78 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2025  5      162.35 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2025  6      159.8  
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2025  7      160.33 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2025  8      144.05 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2025  9      137.6  
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2025  10     148.77 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2025  11     160.57 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2025  12     157.43 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2026  1      159.11 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2026  2      168.26 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2026  3      172.01 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2026  4      179.47 
+HDFC Mid-Cap Opportunities Fund - Direct - Growth      2026  5      187.84 
+Mirae Asset Large Cap Fund - Regular - Growth          2022  1      75.95  
+Mirae Asset Large Cap Fund - Regular - Growth          2022  2      79.72  
+Mirae Asset Large Cap Fund - Regular - Growth          2022  3      80.54  
+Mirae Asset Large Cap Fund - Regular - Growth          2022  4      83.09  
+Mirae Asset Large Cap Fund - Regular - Growth          2022  5      84.3   
+Mirae Asset Large Cap Fund - Regular - Growth          2022  6      86.66  
+Mirae Asset Large Cap Fund - Regular - Growth          2022  7      87.47  
+Mirae Asset Large Cap Fund - Regular - Growth          2022  8      88.04  
+Mirae Asset Large Cap Fund - Regular - Growth          2022  9      90.36  
+Mirae Asset Large Cap Fund - Regular - Growth          2022  10     92.98  
+Mirae Asset Large Cap Fund - Regular - Growth          2022  11     95.6   
+Mirae Asset Large Cap Fund - Regular - Growth          2022  12     98.07  
+Mirae Asset Large Cap Fund - Regular - Growth          2023  1      98.15  
+Mirae Asset Large Cap Fund - Regular - Growth          2023  2      95.51  
+Mirae Asset Large Cap Fund - Regular - Growth          2023  3      94.32  
+Mirae Asset Large Cap Fund - Regular - Growth          2023  4      92.79  
+Mirae Asset Large Cap Fund - Regular - Growth          2023  5      94.51  
+Mirae Asset Large Cap Fund - Regular - Growth          2023  6      97.39  
+Mirae Asset Large Cap Fund - Regular - Growth          2023  7      98.49  
+Mirae Asset Large Cap Fund - Regular - Growth          2023  8      95.39  
+Mirae Asset Large Cap Fund - Regular - Growth          2023  9      92.57  
+Mirae Asset Large Cap Fund - Regular - Growth          2023  10     91.68  
+Mirae Asset Large Cap Fund - Regular - Growth          2023  11     96.06  
+Mirae Asset Large Cap Fund - Regular - Growth          2023  12     96.71  
+Mirae Asset Large Cap Fund - Regular - Growth          2024  1      95.53  
+Mirae Asset Large Cap Fund - Regular - Growth          2024  2      101.52 
+Mirae Asset Large Cap Fund - Regular - Growth          2024  3      112.0  
+Mirae Asset Large Cap Fund - Regular - Growth          2024  4      118.45 
+Mirae Asset Large Cap Fund - Regular - Growth          2024  5      117.42 
+Mirae Asset Large Cap Fund - Regular - Growth          2024  6      120.74 
+Mirae Asset Large Cap Fund - Regular - Growth          2024  7      123.38 
+Mirae Asset Large Cap Fund - Regular - Growth          2024  8      127.49 
+Mirae Asset Large Cap Fund - Regular - Growth          2024  9      130.61 
+Mirae Asset Large Cap Fund - Regular - Growth          2024  10     132.54 
+Mirae Asset Large Cap Fund - Regular - Growth          2024  11     147.85 
+Mirae Asset Large Cap Fund - Regular - Growth          2024  12     160.04 
+Mirae Asset Large Cap Fund - Regular - Growth          2025  1      169.12 
+Mirae Asset Large Cap Fund - Regular - Growth          2025  2      164.56 
+Mirae Asset Large Cap Fund - Regular - Growth          2025  3      169.58 
+Mirae Asset Large Cap Fund - Regular - Growth          2025  4      181.04 
+Mirae Asset Large Cap Fund - Regular - Growth          2025  5      189.81 
+Mirae Asset Large Cap Fund - Regular - Growth          2025  6      200.63 
+Mirae Asset Large Cap Fund - Regular - Growth          2025  7      208.82 
+Mirae Asset Large Cap Fund - Regular - Growth          2025  8      209.22 
+Mirae Asset Large Cap Fund - Regular - Growth          2025  9      219.01 
+Mirae Asset Large Cap Fund - Regular - Growth          2025  10     222.48 
+Mirae Asset Large Cap Fund - Regular - Growth          2025  11     223.36 
+Mirae Asset Large Cap Fund - Regular - Growth          2025  12     231.71 
+Mirae Asset Large Cap Fund - Regular - Growth          2026  1      229.39 
+Mirae Asset Large Cap Fund - Regular - Growth          2026  2      225.7  
+Mirae Asset Large Cap Fund - Regular - Growth          2026  3      232.82 
+Mirae Asset Large Cap Fund - Regular - Growth          2026  4      244.27 
+Mirae Asset Large Cap Fund - Regular - Growth          2026  5      238.22 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2022  1      83.97  
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2022  2      81.3   
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2022  3      83.29  
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2022  4      84.97  
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2022  5      83.46  
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2022  6      83.34  
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2022  7      82.49  
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2022  8      85.44  
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2022  9      94.01  
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2022  10     101.38 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2022  11     113.58 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2022  12     119.29 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2023  1      122.48 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2023  2      126.03 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2023  3      123.72 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2023  4      128.33 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2023  5      133.2  
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2023  6      141.02 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2023  7      140.37 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2023  8      143.05 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2023  9      150.42 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2023  10     148.42 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2023  11     147.17 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2023  12     141.45 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2024  1      135.17 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2024  2      140.45 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2024  3      149.92 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2024  4      151.18 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2024  5      157.02 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2024  6      163.5  
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2024  7      168.1  
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2024  8      173.25 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2024  9      171.46 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2024  10     176.67 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2024  11     176.6  
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2024  12     171.78 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2025  1      166.69 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2025  2      168.84 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2025  3      177.24 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2025  4      182.32 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2025  5      181.55 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2025  6      189.21 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2025  7      190.79 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2025  8      182.02 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2025  9      176.56 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2025  10     182.02 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2025  11     187.01 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2025  12     184.89 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2026  1      197.8  
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2026  2      193.75 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2026  3      190.71 
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2026  4      201.5  
+Mirae Asset Emerging Bluechip Fund - Regular - Growth  2026  5      199.95 
+Mirae Asset Tax Saver Fund - Regular - Growth          2022  1      29.36  
+Mirae Asset Tax Saver Fund - Regular - Growth          2022  2      29.35  
+Mirae Asset Tax Saver Fund - Regular - Growth          2022  3      30.44  
+Mirae Asset Tax Saver Fund - Regular - Growth          2022  4      33.38  
+Mirae Asset Tax Saver Fund - Regular - Growth          2022  5      33.32  
+Mirae Asset Tax Saver Fund - Regular - Growth          2022  6      34.95  
+Mirae Asset Tax Saver Fund - Regular - Growth          2022  7      35.55  
+Mirae Asset Tax Saver Fund - Regular - Growth          2022  8      36.52  
+Mirae Asset Tax Saver Fund - Regular - Growth          2022  9      35.93  
+Mirae Asset Tax Saver Fund - Regular - Growth          2022  10     36.66  
+Mirae Asset Tax Saver Fund - Regular - Growth          2022  11     37.77  
+Mirae Asset Tax Saver Fund - Regular - Growth          2022  12     41.11  
+Mirae Asset Tax Saver Fund - Regular - Growth          2023  1      42.45  
+Mirae Asset Tax Saver Fund - Regular - Growth          2023  2      45.79  
+Mirae Asset Tax Saver Fund - Regular - Growth          2023  3      48.42  
+Mirae Asset Tax Saver Fund - Regular - Growth          2023  4      47.23  
+Mirae Asset Tax Saver Fund - Regular - Growth          2023  5      45.63  
+Mirae Asset Tax Saver Fund - Regular - Growth          2023  6      48.54  
+Mirae Asset Tax Saver Fund - Regular - Growth          2023  7      52.46  
+Mirae Asset Tax Saver Fund - Regular - Growth          2023  8      53.45  
+Mirae Asset Tax Saver Fund - Regular - Growth          2023  9      50.69  
+Mirae Asset Tax Saver Fund - Regular - Growth          2023  10     47.47  
+Mirae Asset Tax Saver Fund - Regular - Growth          2023  11     46.6   
+Mirae Asset Tax Saver Fund - Regular - Growth          2023  12     48.98  
+Mirae Asset Tax Saver Fund - Regular - Growth          2024  1      49.28  
+Mirae Asset Tax Saver Fund - Regular - Growth          2024  2      48.56  
+Mirae Asset Tax Saver Fund - Regular - Growth          2024  3      50.64  
+Mirae Asset Tax Saver Fund - Regular - Growth          2024  4      55.66  
+Mirae Asset Tax Saver Fund - Regular - Growth          2024  5      55.32  
+Mirae Asset Tax Saver Fund - Regular - Growth          2024  6      53.94  
+Mirae Asset Tax Saver Fund - Regular - Growth          2024  7      56.59  
+Mirae Asset Tax Saver Fund - Regular - Growth          2024  8      59.31  
+Mirae Asset Tax Saver Fund - Regular - Growth          2024  9      58.69  
+Mirae Asset Tax Saver Fund - Regular - Growth          2024  10     58.37  
+Mirae Asset Tax Saver Fund - Regular - Growth          2024  11     61.03  
+Mirae Asset Tax Saver Fund - Regular - Growth          2024  12     59.08  
+Mirae Asset Tax Saver Fund - Regular - Growth          2025  1      58.1   
+Mirae Asset Tax Saver Fund - Regular - Growth          2025  2      62.16  
+Mirae Asset Tax Saver Fund - Regular - Growth          2025  3      65.91  
+Mirae Asset Tax Saver Fund - Regular - Growth          2025  4      70.08  
+Mirae Asset Tax Saver Fund - Regular - Growth          2025  5      69.37  
+Mirae Asset Tax Saver Fund - Regular - Growth          2025  6      67.65  
+Mirae Asset Tax Saver Fund - Regular - Growth          2025  7      70.63  
+Mirae Asset Tax Saver Fund - Regular - Growth          2025  8      69.61  
+Mirae Asset Tax Saver Fund - Regular - Growth          2025  9      70.02  
+Mirae Asset Tax Saver Fund - Regular - Growth          2025  10     69.06  
+Mirae Asset Tax Saver Fund - Regular - Growth          2025  11     74.63  
+Mirae Asset Tax Saver Fund - Regular - Growth          2025  12     75.14  
+Mirae Asset Tax Saver Fund - Regular - Growth          2026  1      74.91  
+Mirae Asset Tax Saver Fund - Regular - Growth          2026  2      77.69  
+Mirae Asset Tax Saver Fund - Regular - Growth          2026  3      80.2   
+Mirae Asset Tax Saver Fund - Regular - Growth          2026  4      85.22  
+Mirae Asset Tax Saver Fund - Regular - Growth          2026  5      90.96  
+DSP Top 100 Equity Fund - Regular - Growth             2022  1      333.14 
+DSP Top 100 Equity Fund - Regular - Growth             2022  2      305.53 
+DSP Top 100 Equity Fund - Regular - Growth             2022  3      315.47 
+DSP Top 100 Equity Fund - Regular - Growth             2022  4      332.77 
+DSP Top 100 Equity Fund - Regular - Growth             2022  5      344.95 
+DSP Top 100 Equity Fund - Regular - Growth             2022  6      337.92 
+DSP Top 100 Equity Fund - Regular - Growth             2022  7      331.94 
+DSP Top 100 Equity Fund - Regular - Growth             2022  8      342.14 
+DSP Top 100 Equity Fund - Regular - Growth             2022  9      344.02 
+DSP Top 100 Equity Fund - Regular - Growth             2022  10     335.36 
+DSP Top 100 Equity Fund - Regular - Growth             2022  11     350.91 
+DSP Top 100 Equity Fund - Regular - Growth             2022  12     359.21 
+DSP Top 100 Equity Fund - Regular - Growth             2023  1      370.96 
+DSP Top 100 Equity Fund - Regular - Growth             2023  2      380.93 
+DSP Top 100 Equity Fund - Regular - Growth             2023  3      384.39 
+DSP Top 100 Equity Fund - Regular - Growth             2023  4      359.58 
+DSP Top 100 Equity Fund - Regular - Growth             2023  5      361.72 
+DSP Top 100 Equity Fund - Regular - Growth             2023  6      386.75 
+DSP Top 100 Equity Fund - Regular - Growth             2023  7      390.6  
+DSP Top 100 Equity Fund - Regular - Growth             2023  8      395.92 
+DSP Top 100 Equity Fund - Regular - Growth             2023  9      381.4  
+DSP Top 100 Equity Fund - Regular - Growth             2023  10     366.34 
+DSP Top 100 Equity Fund - Regular - Growth             2023  11     364.76 
+DSP Top 100 Equity Fund - Regular - Growth             2023  12     383.96 
+DSP Top 100 Equity Fund - Regular - Growth             2024  1      393.12 
+DSP Top 100 Equity Fund - Regular - Growth             2024  2      399.76 
+DSP Top 100 Equity Fund - Regular - Growth             2024  3      422.43 
+DSP Top 100 Equity Fund - Regular - Growth             2024  4      403.93 
+DSP Top 100 Equity Fund - Regular - Growth             2024  5      416.74 
+DSP Top 100 Equity Fund - Regular - Growth             2024  6      421.07 
+DSP Top 100 Equity Fund - Regular - Growth             2024  7      467.34 
+DSP Top 100 Equity Fund - Regular - Growth             2024  8      488.86 
+DSP Top 100 Equity Fund - Regular - Growth             2024  9      468.59 
+DSP Top 100 Equity Fund - Regular - Growth             2024  10     478.86 
+DSP Top 100 Equity Fund - Regular - Growth             2024  11     464.38 
+DSP Top 100 Equity Fund - Regular - Growth             2024  12     450.4  
+DSP Top 100 Equity Fund - Regular - Growth             2025  1      475.69 
+DSP Top 100 Equity Fund - Regular - Growth             2025  2      493.26 
+DSP Top 100 Equity Fund - Regular - Growth             2025  3      493.97 
+DSP Top 100 Equity Fund - Regular - Growth             2025  4      518.06 
+DSP Top 100 Equity Fund - Regular - Growth             2025  5      512.15 
+DSP Top 100 Equity Fund - Regular - Growth             2025  6      509.23 
+DSP Top 100 Equity Fund - Regular - Growth             2025  7      514.14 
+DSP Top 100 Equity Fund - Regular - Growth             2025  8      524.93 
+DSP Top 100 Equity Fund - Regular - Growth             2025  9      542.72 
+DSP Top 100 Equity Fund - Regular - Growth             2025  10     557.17 
+DSP Top 100 Equity Fund - Regular - Growth             2025  11     589.19 
+DSP Top 100 Equity Fund - Regular - Growth             2025  12     615.88 
+DSP Top 100 Equity Fund - Regular - Growth             2026  1      634.3  
+DSP Top 100 Equity Fund - Regular - Growth             2026  2      627.99 
+DSP Top 100 Equity Fund - Regular - Growth             2026  3      611.2  
+DSP Top 100 Equity Fund - Regular - Growth             2026  4      606.42 
+DSP Top 100 Equity Fund - Regular - Growth             2026  5      613.7  
+DSP Midcap Fund - Regular - Growth                     2022  1      79.33  
+DSP Midcap Fund - Regular - Growth                     2022  2      81.11  
+DSP Midcap Fund - Regular - Growth                     2022  3      79.62  
+DSP Midcap Fund - Regular - Growth                     2022  4      79.14  
+DSP Midcap Fund - Regular - Growth                     2022  5      82.04  
+DSP Midcap Fund - Regular - Growth                     2022  6      83.18  
+DSP Midcap Fund - Regular - Growth                     2022  7      81.76  
+DSP Midcap Fund - Regular - Growth                     2022  8      80.84  
+DSP Midcap Fund - Regular - Growth                     2022  9      79.86  
+DSP Midcap Fund - Regular - Growth                     2022  10     76.87  
+DSP Midcap Fund - Regular - Growth                     2022  11     77.73  
+DSP Midcap Fund - Regular - Growth                     2022  12     86.24  
+DSP Midcap Fund - Regular - Growth                     2023  1      87.96  
+DSP Midcap Fund - Regular - Growth                     2023  2      86.61  
+DSP Midcap Fund - Regular - Growth                     2023  3      98.19  
+DSP Midcap Fund - Regular - Growth                     2023  4      110.26 
+DSP Midcap Fund - Regular - Growth                     2023  5      117.36 
+DSP Midcap Fund - Regular - Growth                     2023  6      126.9  
+DSP Midcap Fund - Regular - Growth                     2023  7      129.37 
+DSP Midcap Fund - Regular - Growth                     2023  8      137.11 
+DSP Midcap Fund - Regular - Growth                     2023  9      138.06 
+DSP Midcap Fund - Regular - Growth                     2023  10     138.65 
+DSP Midcap Fund - Regular - Growth                     2023  11     134.12 
+DSP Midcap Fund - Regular - Growth                     2023  12     132.89 
+DSP Midcap Fund - Regular - Growth                     2024  1      139.64 
+DSP Midcap Fund - Regular - Growth                     2024  2      142.65 
+DSP Midcap Fund - Regular - Growth                     2024  3      133.92 
+DSP Midcap Fund - Regular - Growth                     2024  4      129.96 
+DSP Midcap Fund - Regular - Growth                     2024  5      125.33 
+DSP Midcap Fund - Regular - Growth                     2024  6      125.72 
+DSP Midcap Fund - Regular - Growth                     2024  7      133.23 
+DSP Midcap Fund - Regular - Growth                     2024  8      151.95 
+DSP Midcap Fund - Regular - Growth                     2024  9      167.96 
+DSP Midcap Fund - Regular - Growth                     2024  10     186.59 
+DSP Midcap Fund - Regular - Growth                     2024  11     193.44 
+DSP Midcap Fund - Regular - Growth                     2024  12     201.69 
+DSP Midcap Fund - Regular - Growth                     2025  1      218.59 
+DSP Midcap Fund - Regular - Growth                     2025  2      211.15 
+DSP Midcap Fund - Regular - Growth                     2025  3      204.13 
+DSP Midcap Fund - Regular - Growth                     2025  4      195.27 
+DSP Midcap Fund - Regular - Growth                     2025  5      198.31 
+DSP Midcap Fund - Regular - Growth                     2025  6      203.24 
+DSP Midcap Fund - Regular - Growth                     2025  7      213.36 
+DSP Midcap Fund - Regular - Growth                     2025  8      219.29 
+DSP Midcap Fund - Regular - Growth                     2025  9      222.59 
+DSP Midcap Fund - Regular - Growth                     2025  10     228.57 
+DSP Midcap Fund - Regular - Growth                     2025  11     241.63 
+DSP Midcap Fund - Regular - Growth                     2025  12     225.4  
+DSP Midcap Fund - Regular - Growth                     2026  1      226.44 
+DSP Midcap Fund - Regular - Growth                     2026  2      246.08 
+DSP Midcap Fund - Regular - Growth                     2026  3      241.98 
+DSP Midcap Fund - Regular - Growth                     2026  4      247.46 
+DSP Midcap Fund - Regular - Growth                     2026  5      249.6  
+DSP Small Cap Fund - Regular - Growth                  2022  1      80.94  
+DSP Small Cap Fund - Regular - Growth                  2022  2      80.64  
+DSP Small Cap Fund - Regular - Growth                  2022  3      84.45  
+DSP Small Cap Fund - Regular - Growth                  2022  4      79.46  
+DSP Small Cap Fund - Regular - Growth                  2022  5      82.11  
+DSP Small Cap Fund - Regular - Growth                  2022  6      83.02  
+DSP Small Cap Fund - Regular - Growth                  2022  7      77.91  
+DSP Small Cap Fund - Regular - Growth                  2022  8      77.66  
+DSP Small Cap Fund - Regular - Growth                  2022  9      80.96  
+DSP Small Cap Fund - Regular - Growth                  2022  10     81.16  
+DSP Small Cap Fund - Regular - Growth                  2022  11     91.6   
+DSP Small Cap Fund - Regular - Growth                  2022  12     106.05 
+DSP Small Cap Fund - Regular - Growth                  2023  1      116.62 
+DSP Small Cap Fund - Regular - Growth                  2023  2      121.64 
+DSP Small Cap Fund - Regular - Growth                  2023  3      119.07 
+DSP Small Cap Fund - Regular - Growth                  2023  4      133.25 
+DSP Small Cap Fund - Regular - Growth                  2023  5      136.58 
+DSP Small Cap Fund - Regular - Growth                  2023  6      141.76 
+DSP Small Cap Fund - Regular - Growth                  2023  7      136.54 
+DSP Small Cap Fund - Regular - Growth                  2023  8      129.38 
+DSP Small Cap Fund - Regular - Growth                  2023  9      116.84 
+DSP Small Cap Fund - Regular - Growth                  2023  10     112.93 
+DSP Small Cap Fund - Regular - Growth                  2023  11     115.25 
+DSP Small Cap Fund - Regular - Growth                  2023  12     134.8  
+DSP Small Cap Fund - Regular - Growth                  2024  1      149.99 
+DSP Small Cap Fund - Regular - Growth                  2024  2      149.16 
+DSP Small Cap Fund - Regular - Growth                  2024  3      142.09 
+DSP Small Cap Fund - Regular - Growth                  2024  4      158.5  
+DSP Small Cap Fund - Regular - Growth                  2024  5      167.16 
+DSP Small Cap Fund - Regular - Growth                  2024  6      163.06 
+DSP Small Cap Fund - Regular - Growth                  2024  7      157.06 
+DSP Small Cap Fund - Regular - Growth                  2024  8      140.77 
+DSP Small Cap Fund - Regular - Growth                  2024  9      141.25 
+DSP Small Cap Fund - Regular - Growth                  2024  10     131.76 
+DSP Small Cap Fund - Regular - Growth                  2024  11     127.29 
+DSP Small Cap Fund - Regular - Growth                  2024  12     128.43 
+DSP Small Cap Fund - Regular - Growth                  2025  1      134.55 
+DSP Small Cap Fund - Regular - Growth                  2025  2      143.69 
+DSP Small Cap Fund - Regular - Growth                  2025  3      151.45 
+DSP Small Cap Fund - Regular - Growth                  2025  4      164.35 
+DSP Small Cap Fund - Regular - Growth                  2025  5      169.23 
+DSP Small Cap Fund - Regular - Growth                  2025  6      174.31 
+DSP Small Cap Fund - Regular - Growth                  2025  7      170.89 
+DSP Small Cap Fund - Regular - Growth                  2025  8      180.15 
+DSP Small Cap Fund - Regular - Growth                  2025  9      197.83 
+DSP Small Cap Fund - Regular - Growth                  2025  10     217.52 
+DSP Small Cap Fund - Regular - Growth                  2025  11     247.33 
+DSP Small Cap Fund - Regular - Growth                  2025  12     253.74 
+DSP Small Cap Fund - Regular - Growth                  2026  1      253.51 
+DSP Small Cap Fund - Regular - Growth                  2026  2      249.43 
+DSP Small Cap Fund - Regular - Growth                  2026  3      263.05 
+DSP Small Cap Fund - Regular - Growth                  2026  4      305.94 
+DSP Small Cap Fund - Regular - Growth                  2026  5      303.72 
+year  total_inflow_crore  yoy_growth_pct
+----  ------------------  --------------
+2022  149437.0                          
+2023  184763.0            23.64         
+2024  269781.0            46.01         
+2025  335740.0            24.45         
+state           tx_count  total_inr  avg_inr 
+--------------  --------  ---------  --------
+Punjab          2965      315780459  106503.0
+Tamil Nadu      2806      315177237  112323.0
+Madhya Pradesh  2931      308312493  105190.0
+Rajasthan       2577      298645822  115889.0
+Gujarat         2780      298358940  107323.0
+West Bengal     2748      297182514  108145.0
+Telangana       2718      290219284  106777.0
+Delhi           2677      289633404  108193.0
+Uttar Pradesh   2695      285368873  105888.0
+Haryana         2736      279634354  102206.0
+Karnataka       2621      273753570  104446.0
+Maharashtra     2524      269513480  106780.0
+fund_house                scheme_name                                           category  sub_category    expense_ratio_pct
+------------------------  ----------------------------------------------------  --------  --------------  -----------------
+Nippon India MF           Nippon India Gilt Securities Fund - Regular - Growth  Debt      Gilt            0.55             
+HDFC Mutual Fund          HDFC Short Term Debt Fund - Regular - Growth          Debt      Short Duration  0.56             
+Kotak Mahindra MF         Kotak Liquid Fund - Regular - Growth                  Debt      Liquid          0.6              
+SBI Mutual Fund           SBI Bluechip Fund - Direct Plan - Growth              Equity    Large Cap       0.66             
+SBI Mutual Fund           SBI Small Cap Fund - Direct Plan - Growth             Equity    Small Cap       0.72             
+Nippon India MF           Nippon India Large Cap Fund - Direct - Growth         Equity    Large Cap       0.72             
+ICICI Prudential MF       ICICI Pru Liquid Fund - Regular - Growth              Debt      Liquid          0.74             
+Axis Mutual Fund          Axis Bluechip Fund - Direct - Growth                  Equity    Large Cap       0.75             
+SBI Mutual Fund           SBI Magnum Gilt Fund - Regular Plan - Growth          Debt      Gilt            0.77             
+HDFC Mutual Fund          HDFC Mid-Cap Opportunities Fund - Direct - Growth     Equity    Mid Cap         0.78             
+Aditya Birla Sun Life MF  ABSL Liquid Fund - Regular - Growth                   Debt      Liquid          0.79             
+ICICI Prudential MF       ICICI Pru Bluechip Fund - Direct - Growth             Equity    Large Cap       0.8              
+Nippon India MF           Nippon India ETF Nifty 50 BeES                        Equity    Index/ETF       0.89             
+HDFC Mutual Fund          HDFC Top 100 Fund - Direct Plan - Growth              Equity    Large Cap       0.92             
+category           net_inflow_crore_fy25
+-----------------  ---------------------
+Liquid             451275.0             
+Sectoral/Thematic  103829.0             
+Flexi Cap          63989.0              
+Large & Mid Cap    57752.0              
+Short Duration     55530.0              
+Mid Cap            55312.0              
+Small Cap          46596.0              
+Hybrid             38868.0              
+Large Cap          25633.0              
+Value/Contra       16980.0              
+Gilt               10395.0              
+ELSS               6080.0               
+transaction_type  tx_count  total_inr   avg_inr 
+----------------  --------  ----------  --------
+Lumpsum           8095      2059821448  254456.0
+Redemption        4967      1244525491  250559.0
+SIP               19716     217233491   11018.0 
+fund_house                scheme_name                                   sharpe_ratio  return_3yr_pct  morningstar_rating
+------------------------  --------------------------------------------  ------------  --------------  ------------------
+ICICI Prudential MF       ICICI Pru Liquid Fund - Regular - Growth      7.68          7.68            5                 
+Kotak Mahindra MF         Kotak Liquid Fund - Regular - Growth          6.18          6.18            3                 
+Aditya Birla Sun Life MF  ABSL Liquid Fund - Regular - Growth           5.14          5.14            5                 
+HDFC Mutual Fund          HDFC Short Term Debt Fund - Regular - Growth  1.84          7.37            3                 
+SBI Mutual Fund           SBI Magnum Gilt Fund - Regular Plan - Growth  1.52          6.07            5                 
+sector          holdings  total_weight_pct
+--------------  --------  ----------------
+Banking         60        652.26          
+IT              40        455.47          
+Pharma          38        407.45          
+Automobile      33        323.65          
+Utilities       24        265.54          
+FMCG            21        229.11          
+Infrastructure  22        192.16          
+Diversified     14        169.23          
+Telecom         15        145.62          
+Consumer Goods  9         127.61          
+NBFC            11        119.09          
+Energy          13        117.91          
+Cement          12        105.03          
+Paints          10        89.86           
+city_tier  investors  total_inr   share_pct
+---------  ---------  ----------  ---------
+B30        1665       1202325640  34.14    
+T30        3335       2319254790  65.86    
